@@ -411,6 +411,18 @@
   box-shadow: var(--shadow-sm);
 }
 
+.info-card-media {
+  margin: -1.5rem -1.5rem 1.25rem;
+  overflow: hidden;
+  border-radius: calc(var(--radius-md) - 2px) calc(var(--radius-md) - 2px) 0 0;
+}
+
+.info-card-media img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
 .info-tag {
   display: inline-block;
   padding: 0.2rem 0.65rem;
