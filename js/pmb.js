@@ -58,15 +58,17 @@ document.addEventListener('DOMContentLoaded', () => {
   const outDiskon = document.getElementById('out-diskon');
   const outTotal = document.getElementById('out-total');
 
+  const baseTuition = { pangkal: 30000000, ukt: 12500000 };
+
   const tuitionTable = {
-    literasi: { pangkal: 8500000, ukt: 6500000 },
-    informatika: { pangkal: 10500000, ukt: 8200000 },
-    sainsdata: { pangkal: 10000000, ukt: 7900000 },
-    dkv: { pangkal: 9500000, ukt: 7600000 },
-    bisnis: { pangkal: 9000000, ukt: 7200000 },
-    hukum: { pangkal: 8500000, ukt: 6800000 },
-    vokasi: { pangkal: 9000000, ukt: 7400000 },
-    s2: { pangkal: 7500000, ukt: 11500000 },
+    literasi: baseTuition,
+    informatika: baseTuition,
+    sainsdata: baseTuition,
+    dkv: baseTuition,
+    bisnis: baseTuition,
+    hukum: baseTuition,
+    vokasi: baseTuition,
+    s2: baseTuition,
   };
 
   const formatRupiah = (amount) =>
