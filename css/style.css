@@ -45,6 +45,7 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -355,6 +356,37 @@ ol {
 .header-inner > * {
   flex-shrink: 0;
   white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .header-inner {
+    gap: 0.5rem;
+  }
+
+  .site-logo {
+    gap: 0.5rem;
+    flex-shrink: 1;
+    min-inline-size: 0;
+    white-space: normal;
+  }
+
+  .site-logo img {
+    inline-size: 2.25rem;
+    block-size: 2.25rem;
+  }
+
+  .site-logo-title {
+    font-size: 0.92rem;
+  }
+
+  .site-logo-sub {
+    display: none;
+  }
+
+  .menu-button {
+    padding: 0.45rem 0.75rem;
+    font-size: 0.85rem;
+  }
 }
 
 .site-logo {
