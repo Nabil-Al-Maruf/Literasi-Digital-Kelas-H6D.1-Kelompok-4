@@ -915,6 +915,10 @@
   color: var(--ink);
 }
 
+.news-extra p + p {
+  margin-top: 0.6rem;
+}
+
 /* FAQ PMB */
 .faq-list {
   display: grid;
