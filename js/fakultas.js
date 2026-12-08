@@ -240,6 +240,7 @@ const PRODI_LIST = [
 
   function renderCards() {
     const query = searchQuery.trim().toLowerCase();
+    const levelOrder = { S1: 1, D4: 2, S2: 3 };
     const filtered = PRODI_LIST.filter((item) => {
       const matchFaculty = activeFaculty === 'all' || item.facultyId === activeFaculty;
       const matchLevel = activeLevel === 'all' || item.level === activeLevel;
@@ -250,7 +251,7 @@ const PRODI_LIST = [
         item.summary.toLowerCase().includes(query) ||
         item.careers.some((c) => c.toLowerCase().includes(query));
       return matchFaculty && matchLevel && matchSearch;
-    });
+    }).sort((a, b) => (levelOrder[a.level] || 99) - (levelOrder[b.level] || 99));
 
     resultCount.textContent = `Menampilkan ${filtered.length} dari ${PRODI_LIST.length} program studi`;
 
