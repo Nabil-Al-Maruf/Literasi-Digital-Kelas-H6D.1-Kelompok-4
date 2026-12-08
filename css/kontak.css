@@ -406,3 +406,8 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Hilangkan ikon © bawaan dari style.css pada footer */
+.footer-bottom p::before {
+  content: none;
+}
