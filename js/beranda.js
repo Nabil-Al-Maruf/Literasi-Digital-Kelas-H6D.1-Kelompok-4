@@ -6,6 +6,64 @@
 
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // 0. Preloader Intro Logo (Ringan & Support Mobile)
+  const preloader = document.getElementById('page-preloader');
+  if (preloader) {
+    if (reduceMotion) {
+      preloader.remove();
+    } else {
+      const video = document.getElementById('preloader-video');
+      const skipBtn = document.getElementById('preloader-skip');
+      let pageLoaded = document.readyState === 'complete';
+      let minTimeDone = false;
+      let closed = false;
+
+      const closePreloader = () => {
+        if (closed) return;
+        closed = true;
+        preloader.classList.add('is-done');
+        setTimeout(() => preloader.remove(), 500);
+      };
+
+      const tryClose = () => {
+        if (pageLoaded && minTimeDone) closePreloader();
+      };
+
+      if (video) {
+        video.playbackRate = 2.2;
+        video.play().catch(() => {});
+        video.addEventListener('ended', () => {
+          minTimeDone = true;
+          tryClose();
+        });
+        video.addEventListener('error', () => {
+          minTimeDone = true;
+          tryClose();
+        });
+      }
+
+      window.addEventListener(
+        'load',
+        () => {
+          pageLoaded = true;
+          tryClose();
+        },
+        { once: true }
+      );
+
+      // Pastikan animasi logo tampil cukup, tapi tidak menahan user terlalu lama di HP
+      setTimeout(() => {
+        minTimeDone = true;
+        tryClose();
+      }, 4500);
+
+      // Batas maksimal jika jaringan lambat agar halaman tidak macet
+      setTimeout(closePreloader, 5800);
+
+      skipBtn?.addEventListener('click', closePreloader);
+    }
+  }
+
   // 1. Slideshow hero
   const hero = document.querySelector('.hero');
   if (hero) {

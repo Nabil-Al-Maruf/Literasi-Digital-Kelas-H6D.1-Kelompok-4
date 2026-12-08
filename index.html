@@ -15,10 +15,32 @@
     href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261209c">
-  <link rel="stylesheet" href="css/beranda.css?v=20261209c">
+  <link rel="stylesheet" href="css/beranda.css?v=20261209d">
 </head>
 
 <body>
+  <!-- Preloader Intro Logo (Ringan & Support Mobile) -->
+  <div id="page-preloader" class="preloader" role="status" aria-live="polite" aria-label="Memuat halaman Institut Literasi Digidaw">
+    <div class="preloader-inner">
+      <video
+        id="preloader-video"
+        class="preloader-video"
+        autoplay
+        muted
+        playsinline
+        preload="auto"
+        poster="assets/beranda/logo-ild.jpg"
+        width="854"
+        height="480"
+      >
+        <source src="assets/beranda/logo-intro.mp4" type="video/mp4">
+      </video>
+      <div class="preloader-bar" aria-hidden="true"><span></span></div>
+      <p class="preloader-label">Memuat aset kampus&hellip;</p>
+      <button id="preloader-skip" class="preloader-skip" type="button">Lewati &rarr;</button>
+    </div>
+  </div>
+
   <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
   <div class="scroll-progress" aria-hidden="true"></div>
 
@@ -530,7 +552,7 @@
   </button>
 
   <script src="js/script.js?v=20261209c"></script>
-  <script src="js/beranda.js?v=20261209c"></script>
+  <script src="js/beranda.js?v=20261209d"></script>
 </body>
 
 </html>

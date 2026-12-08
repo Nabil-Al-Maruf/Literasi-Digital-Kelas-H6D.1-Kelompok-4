@@ -4,6 +4,100 @@
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
+   Preloader Intro Video (Ringan & Support Mobile)
+   -------------------------------------------------------------------------- */
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9500;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background-color: #f5f4f0;
+  transition: opacity 0.45s ease, visibility 0.45s ease;
+}
+
+.preloader.is-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.preloader-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  text-align: center;
+}
+
+.preloader-video {
+  inline-size: min(88dvw, 32rem);
+  block-size: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+  pointer-events: none;
+}
+
+.preloader-bar {
+  inline-size: min(68dvw, 15rem);
+  block-size: 3px;
+  border-radius: 999px;
+  background-color: rgb(128 0 0 / 0.14);
+  overflow: hidden;
+}
+
+.preloader-bar span {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  background: linear-gradient(90deg, var(--maroon), var(--gold-dark));
+  transform-origin: left center;
+  transform: scaleX(0);
+  animation: ild-preload-bar 4.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes ild-preload-bar {
+  to { transform: scaleX(1); }
+}
+
+.preloader-label {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--maroon);
+}
+
+.preloader-skip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 2.5rem;
+  padding: 0.4rem 1.1rem;
+  border: 1px solid rgb(128 0 0 / 0.25);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--maroon);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.preloader-skip:hover {
+  background-color: var(--maroon);
+  color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preloader {
+    display: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
    Utilitas beranda
    -------------------------------------------------------------------------- */
 .eyebrow {
