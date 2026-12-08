@@ -76,20 +76,40 @@
     updateNavLayout();
   }
 
-  // 3. Floating Back-to-Top Button
+  // 3. Global Scroll Progress Bar, Header Scroll State & Back-to-Top Button
+  const progressBar = document.querySelector('.scroll-progress');
   const backToTopBtn = document.querySelector('.back-to-top');
-  if (backToTopBtn) {
-    const toggleBackToTop = () => {
-      if (window.scrollY > 420) {
-        backToTopBtn.classList.add('is-visible');
-      } else {
-        backToTopBtn.classList.remove('is-visible');
+  let scrollTicking = false;
+
+  const handleGlobalScroll = () => {
+    const doc = document.documentElement;
+    const scrollable = doc.scrollHeight - window.innerHeight;
+    if (progressBar) {
+      const ratio = scrollable > 0 ? Math.min(Math.max(window.scrollY / scrollable, 0), 1) : 0;
+      progressBar.style.transform = `scaleX(${ratio})`;
+    }
+    if (header) {
+      header.classList.toggle('is-scrolled', window.scrollY > 10);
+    }
+    if (backToTopBtn) {
+      backToTopBtn.classList.toggle('is-visible', window.scrollY > 420);
+    }
+    scrollTicking = false;
+  };
+
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (!scrollTicking) {
+        requestAnimationFrame(handleGlobalScroll);
+        scrollTicking = true;
       }
-    };
+    },
+    { passive: true }
+  );
+  handleGlobalScroll();
 
-    window.addEventListener('scroll', toggleBackToTop, { passive: true });
-    toggleBackToTop();
-
+  if (backToTopBtn) {
     backToTopBtn.addEventListener('click', () => {
       window.scrollTo({
         top: 0,

@@ -4,9 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Beranda — Institut Literasi Digidaw</title>
-  <meta name="description" content="Portal resmi Institut Literasi Digidaw: informasi program studi, penerimaan mahasiswa baru, riset unggulan, dan berita kampus.">
+  <meta name="description" content="Institut Literasi Digidaw (kampus fiktif): program studi, penerimaan mahasiswa baru, kehidupan kampus, dan berita terbaru. Dibuat untuk tugas mata kuliah Literasi Digital.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/beranda.css">
@@ -15,19 +16,7 @@
   <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
   <div class="scroll-progress" aria-hidden="true"></div>
 
-  <!-- Top Utility Bar -->
-  <div class="utility-bar">
-    <div class="container utility-inner">
-      <span class="utility-tagline">Akreditasi Unggul • Kampus Inovasi &amp; Literasi Digital</span>
-      <ul class="utility-links">
-        <li><a href="pmb.html">Portal PMB 2026</a></li>
-        <li><a href="fakultas.html">Perpustakaan Digital</a></li>
-        <li><a href="kontak.html">Layanan Mahasiswa</a></li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- Sticky Global Navbar -->
+  <!-- Navbar -->
   <header class="site-header">
     <div class="container header-inner">
       <a class="site-logo" href="index.html">
@@ -39,13 +28,7 @@
       </a>
 
       <nav class="site-nav" aria-label="Navigasi utama">
-        <button
-          class="menu-button"
-          type="button"
-          popovertarget="site-menu"
-          popovertargetaction="toggle"
-          aria-controls="site-menu"
-        >
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -60,809 +43,388 @@
           <li><a href="fakultas.html">Fakultas &amp; Prodi</a></li>
           <li><a href="pmb.html">Info PMB</a></li>
           <li><a href="kontak.html">Kontak</a></li>
-          <li><a class="nav-cta" href="pmb.html">Daftar Sekarang</a></li>
+          <li><a class="nav-cta" href="pmb.html#formulir-pmb">Daftar Sekarang</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="konten-utama">
-    <!-- 1. Hero Banner -->
-    <section class="hero" aria-label="Sorotan utama">
+    <!-- 1. Hero Slideshow -->
+    <section class="hero" aria-roledescription="carousel" aria-label="Sorotan kampus">
       <div class="hero-media">
-        <img
-          src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80"
-          alt="Mahasiswa berdiskusi di halaman kampus Institut Literasi Digidaw"
-          fetchpriority="high"
-        >
+        <figure class="hero-slide is-active" aria-roledescription="slide" aria-label="1 dari 3">
+          <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1920&q=80" alt="Gedung kampus bergaya klasik dengan halaman rumput yang luas" fetchpriority="high">
+        </figure>
+        <figure class="hero-slide" aria-roledescription="slide" aria-label="2 dari 3" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1920&q=80" alt="Wisudawan melempar toga ke udara saat matahari terbenam" loading="lazy">
+        </figure>
+        <figure class="hero-slide" aria-roledescription="slide" aria-label="3 dari 3" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1920&q=80" alt="Rak buku melingkar di perpustakaan kampus" loading="lazy">
+        </figure>
       </div>
+
       <div class="container hero-content">
-        <span class="hero-badge">Penerimaan Mahasiswa Baru 2026</span>
-        <h1 class="hero-title">Info Day 2026</h1>
+        <span class="hero-badge">
+          <span class="hero-badge-dot" aria-hidden="true"></span>
+          PMB 2026/2027 Telah Dibuka
+        </span>
+        <h1 class="hero-title">Literasi Kuat,<br><em>Masa Depan Digital</em> Hebat</h1>
         <p class="hero-subtitle">
-          Kenali program studi unggulan, beasiswa prestasi, dan kehidupan akademik di Institut Literasi Digidaw secara langsung.
+          Belajar berpikir kritis, beretika, dan cakap teknologi bersama dosen praktisi di kampus yang tumbuh bersama era digital.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="pmb.html">Daftar Info Day Sekarang</a>
-          <a class="btn btn-outline-light" href="fakultas.html">Jelajahi Program Studi</a>
+          <a class="btn btn-gold btn-lg" href="pmb.html#formulir-pmb">
+            Daftar PMB 2026
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a class="btn btn-outline-light btn-lg" href="fakultas.html">Jelajahi Fakultas</a>
         </div>
       </div>
-      <div class="hero-scroll-cue">
-        <a href="#cari-prodi">
-          <span>Gulir ke bawah</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <polyline points="6 9 12 15 18 9"></polyline>
-          </svg>
-        </a>
+
+      <div class="hero-controls container">
+        <div class="hero-dots" role="group" aria-label="Pilih slide">
+          <button type="button" class="hero-dot is-active" aria-label="Tampilkan slide 1" aria-current="true"><span></span></button>
+          <button type="button" class="hero-dot" aria-label="Tampilkan slide 2"><span></span></button>
+          <button type="button" class="hero-dot" aria-label="Tampilkan slide 3"><span></span></button>
+        </div>
+        <button type="button" class="hero-pause" aria-label="Jeda slideshow" aria-pressed="false">
+          <svg class="icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+          <svg class="icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+        </button>
+      </div>
+
+      <a class="hero-scroll" href="#angka" aria-label="Gulir ke konten berikutnya">
+        <span class="hero-scroll-mouse" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- 2. Running Text Pengumuman -->
+    <div class="ticker" aria-label="Pengumuman terbaru">
+      <div class="ticker-track">
+        <ul class="ticker-list">
+          <li><span class="ticker-star" aria-hidden="true">✦</span> Pendaftaran PMB 2026/2027 Gelombang 1 resmi dibuka</li>
+          <li><span class="ticker-star" aria-hidden="true">✦</span> Beasiswa Talenta Emas — potongan biaya hingga 100%</li>
+          <li><span class="ticker-star" aria-hidden="true">✦</span> Info Day Kampus: Sabtu, 17 Januari 2027</li>
+          <li><span class="ticker-star" aria-hidden="true">✦</span> Simposium Literasi Digital Nasional 2026</li>
+          <li><span class="ticker-star" aria-hidden="true">✦</span> 12 Program Studi siap kamu pilih</li>
+        </ul>
+        <ul class="ticker-list" aria-hidden="true">
+          <li><span class="ticker-star">✦</span> Pendaftaran PMB 2026/2027 Gelombang 1 resmi dibuka</li>
+          <li><span class="ticker-star">✦</span> Beasiswa Talenta Emas — potongan biaya hingga 100%</li>
+          <li><span class="ticker-star">✦</span> Info Day Kampus: Sabtu, 17 Januari 2027</li>
+          <li><span class="ticker-star">✦</span> Simposium Literasi Digital Nasional 2026</li>
+          <li><span class="ticker-star">✦</span> 12 Program Studi siap kamu pilih</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 3. Angka Kampus -->
+    <section id="angka" class="stats" aria-label="ILD dalam angka">
+      <div class="container stats-grid">
+        <div class="stat reveal reveal--zoom" style="--i: 0">
+          <span class="stat-num" data-count="4">4</span>
+          <span class="stat-label">Fakultas</span>
+        </div>
+        <div class="stat reveal reveal--zoom" style="--i: 1">
+          <span class="stat-num" data-count="12">12</span>
+          <span class="stat-label">Program Studi</span>
+        </div>
+        <div class="stat reveal reveal--zoom" style="--i: 2">
+          <span class="stat-num" data-count="8500" data-suffix="+">8.500+</span>
+          <span class="stat-label">Mahasiswa Aktif</span>
+        </div>
+        <div class="stat reveal reveal--zoom" style="--i: 3">
+          <span class="stat-num" data-count="120" data-suffix="+">120+</span>
+          <span class="stat-label">Mitra Industri</span>
+        </div>
       </div>
     </section>
 
-    <!-- 2. Cari Program Studi -->
-    <section id="cari-prodi" class="section course-finder">
-      <div class="container">
-        <div class="finder-header reveal">
-          <h2 class="section-title">Cari Program Studi</h2>
-          <p class="section-subtitle" style="margin-inline: auto; margin-block-end: 0;">
-            Temukan jurusan yang sesuai dengan minat dan rencana kariermu di era literasi dan teknologi digital.
+    <!-- 4. Tentang Singkat -->
+    <section class="section about">
+      <div class="container about-grid">
+        <div class="about-media reveal reveal--left">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?auto=format&fit=crop&w=1000&q=80" alt="Ruang kuliah besar dengan layar presentasi dan kursi bertingkat" loading="lazy">
+          </div>
+          <div class="about-img-float">
+            <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=600&q=80" alt="Mahasiswa belajar bersama di dalam kelas" loading="lazy">
+          </div>
+          <div class="about-badge">
+            <strong>15+</strong>
+            <span>Tahun Mencetak<br>Talenta Digital</span>
+          </div>
+        </div>
+
+        <div class="about-body reveal reveal--right">
+          <span class="eyebrow">Tentang ILD</span>
+          <h2 class="section-title">Tempat Tradisi Keilmuan Bertemu Kecakapan Digital</h2>
+          <p class="about-lead">
+            Institut Literasi Digidaw hadir untuk melahirkan lulusan yang tidak hanya mahir teknologi, tapi juga kritis memilah informasi dan bijak di ruang digital.
           </p>
+          <ul class="check-list">
+            <li>Kurikulum berbasis proyek nyata bersama mitra industri</li>
+            <li>Laboratorium literasi digital &amp; perpustakaan modern</li>
+            <li>Dosen praktisi dan peneliti berpengalaman</li>
+          </ul>
+          <a class="btn btn-primary" href="profil.html">
+            Kenali Profil Kampus
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Fakultas + Cari Prodi -->
+    <section id="fakultas" class="section faculties">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Fakultas &amp; Program Studi</span>
+          <h2 class="section-title">Temukan Jurusan Impianmu</h2>
+          <p class="section-subtitle">Empat fakultas dengan 12 program studi yang dirancang untuk kebutuhan dunia kerja digital.</p>
         </div>
 
         <div class="finder-search-wrap reveal">
           <form class="course-search-form" role="search" aria-label="Cari program studi">
-            <label class="sr-only" for="course-search-input">Cari nama program studi atau kata kunci</label>
-            <input
-              id="course-search-input"
-              type="search"
-              placeholder="Ketik program studi, misal: Informatika, Literasi, Data, Hukum..."
-              autocomplete="off"
-            >
-            <button type="submit" aria-label="Cari program studi">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                <circle cx="11" cy="11" r="8"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              </svg>
-              <span>Cari</span>
-            </button>
+            <label class="sr-only" for="course-search-input">Cari nama program studi</label>
+            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input id="course-search-input" type="search" placeholder="Cari prodi, misal: Informatika, Desain, Bisnis..." autocomplete="off">
+            <button type="submit">Cari</button>
           </form>
           <div id="course-search-results" class="search-results" hidden aria-live="polite"></div>
-          <div class="finder-all-link">
-            <a class="btn-link" href="fakultas.html">Lihat semua program studi &rarr;</a>
+        </div>
+
+        <div class="fac-grid">
+          <a class="fac-card reveal" style="--i: 0" href="fakultas.html">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy">
+            <div class="fac-body">
+              <span class="fac-count">4 Program Studi</span>
+              <h3>Ilmu Komputer &amp; Literasi Digital</h3>
+              <p>Informatika, Sistem Informasi, Rekayasa Perangkat Lunak, hingga Magister TI.</p>
+              <span class="fac-more">Lihat prodi <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="fac-card reveal" style="--i: 1" href="fakultas.html">
+            <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy">
+            <div class="fac-body">
+              <span class="fac-count">3 Program Studi</span>
+              <h3>Komunikasi &amp; Media</h3>
+              <p>Komunikasi Digital, Produksi Media Kreatif, dan Kajian Media &amp; Literasi.</p>
+              <span class="fac-more">Lihat prodi <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="fac-card reveal" style="--i: 2" href="fakultas.html">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy">
+            <div class="fac-body">
+              <span class="fac-count">2 Program Studi</span>
+              <h3>Ekonomi &amp; Bisnis Digital</h3>
+              <p>Bisnis Digital serta Akuntansi &amp; Teknologi Keuangan.</p>
+              <span class="fac-more">Lihat prodi <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="fac-card reveal" style="--i: 3" href="fakultas.html">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy">
+            <div class="fac-body">
+              <span class="fac-count">3 Program Studi</span>
+              <h3>Desain &amp; Seni Kreatif</h3>
+              <p>Desain Komunikasi Visual, Desain Interaksi &amp; UI/UX, serta Animasi &amp; Game Art.</p>
+              <span class="fac-more">Lihat prodi <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Kenapa ILD -->
+    <section class="section why">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow">Kenapa Memilih ILD?</span>
+          <h2 class="section-title">Belajar Lebih dari Sekadar di Kelas</h2>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal" style="--i: 0">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+            </div>
+            <h3>Kurikulum Relevan</h3>
+            <p>Materi disusun bersama praktisi agar sesuai kebutuhan industri digital terkini.</p>
+          </article>
+          <article class="why-card reveal" style="--i: 1">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3>Dosen Praktisi</h3>
+            <p>Belajar langsung dari pengajar yang aktif di riset, media, dan industri teknologi.</p>
+          </article>
+          <article class="why-card reveal" style="--i: 2">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+            </div>
+            <h3>Magang Terjamin</h3>
+            <p>Program magang di lebih dari 120 mitra perusahaan dan instansi.</p>
+          </article>
+          <article class="why-card reveal" style="--i: 3">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg>
+            </div>
+            <h3>Beasiswa Melimpah</h3>
+            <p>Beragam jalur beasiswa prestasi, KIP-Kuliah, hingga beasiswa mitra industri.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Galeri Kehidupan Kampus -->
+    <section class="section gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Kehidupan Kampus</span>
+          <h2 class="section-title">Seru Belajar, Seru Berkarya</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item--big reveal reveal--zoom" style="--i: 0">
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1000&q=80" alt="Sekelompok mahasiswa tersenyum duduk bersama di taman kampus" loading="lazy">
+            <figcaption>Komunitas &amp; Organisasi</figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal--zoom" style="--i: 1">
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=80" alt="Mahasiswa berdiskusi santai sambil belajar" loading="lazy">
+            <figcaption>Belajar Kelompok</figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal--zoom" style="--i: 2">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=80" alt="Mahasiswa mengerjakan proyek pemrograman di laboratorium komputer" loading="lazy">
+            <figcaption>Lab Komputer</figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal--zoom" style="--i: 3">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=80" alt="Lorong perpustakaan dengan rak buku tinggi dan lampu gantung" loading="lazy">
+            <figcaption>Perpustakaan</figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal--zoom" style="--i: 4">
+            <img src="https://images.unsplash.com/photo-1525921429624-479b6a26d84d?auto=format&fit=crop&w=700&q=80" alt="Suasana wisuda dengan para lulusan bertoga" loading="lazy">
+            <figcaption>Wisuda</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Berita Terbaru -->
+    <section class="section news">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow">Kabar Kampus</span>
+            <h2 class="section-title">Berita Terbaru</h2>
           </div>
+          <a class="btn-link" href="pmb.html#berita-agenda">Lihat semua berita →</a>
         </div>
 
-        <div class="study-areas-wrap reveal">
-          <h3 class="study-areas-heading">Bidang Studi Populer</h3>
-          <ul class="study-areas">
-            <li>
-              <a class="link-row" href="fakultas.html">
-                <span class="link-row-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
-                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
-                  </svg>
-                </span>
-                <span>Literasi Digital &amp; Humaniora</span>
-                <span class="link-row-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a class="link-row" href="fakultas.html">
-                <span class="link-row-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <rect x="2" y="3" width="20" height="14" rx="2"></rect>
-                    <line x1="8" y1="21" x2="16" y2="21"></line>
-                    <line x1="12" y1="17" x2="12" y2="21"></line>
-                  </svg>
-                </span>
-                <span>Teknik Informatika &amp; AI</span>
-                <span class="link-row-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a class="link-row" href="fakultas.html">
-                <span class="link-row-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M12 20V10"></path>
-                    <path d="M18 20V4"></path>
-                    <path d="M6 20v-4"></path>
-                  </svg>
-                </span>
-                <span>Sains Data &amp; Analitika</span>
-                <span class="link-row-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a class="link-row" href="fakultas.html">
-                <span class="link-row-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                  </svg>
-                </span>
-                <span>Hukum &amp; Etika Siber</span>
-                <span class="link-row-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a class="link-row" href="fakultas.html">
-                <span class="link-row-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polygon points="12 2 19 21 12 17 5 21 12 2"></polygon>
-                  </svg>
-                </span>
-                <span>Desain Komunikasi &amp; UI/UX</span>
-                <span class="link-row-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a class="link-row" href="fakultas.html">
-                <span class="link-row-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="12" cy="12" r="10"></circle>
-                    <line x1="2" y1="12" x2="22" y2="12"></line>
-                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-                  </svg>
-                </span>
-                <span>Manajemen Bisnis Digital</span>
-                <span class="link-row-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a class="link-row" href="fakultas.html">
-                <span class="link-row-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                    <polyline points="14 2 14 8 20 8"></polyline>
-                    <line x1="16" y1="13" x2="8" y2="13"></line>
-                  </svg>
-                </span>
-                <span>Jurnalistik &amp; Media Baru</span>
-                <span class="link-row-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a class="link-row" href="fakultas.html">
-                <span class="link-row-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                  </svg>
-                </span>
-                <span>Inovasi Pendidikan Digital</span>
-                <span class="link-row-arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Split Feature: Kuliah di ILD -->
-    <section class="split-feature split-feature--warm">
-      <div class="split-media">
-        <img
-          src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
-          alt="Mahasiswa berdiskusi kelompok di ruang belajar perpustakaan Institut Literasi Digidaw"
-          loading="lazy"
-        >
-      </div>
-      <div class="split-body reveal">
-        <span class="split-eyebrow">Akademik &amp; Perkuliahan</span>
-        <h2 class="section-title">Kuliah di ILD</h2>
-        <p>
-          Pembelajaran fleksibel berbasis proyek nyata, bimbingan dosen peneliti berpengalaman, serta akses penuh ke laboratorium literasi digital dan perpustakaan modern.
-        </p>
-        <ul class="feature-links">
-          <li>
-            <a href="pmb.html">
-              <span>Jalur Penerimaan &amp; Jadwal PMB</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
+        <div class="news-grid">
+          <article class="news-card reveal" style="--i: 0">
+            <a class="news-media" href="pmb.html#berita-agenda" tabindex="-1" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
+              <span class="news-pill">Kampus</span>
             </a>
-          </li>
-          <li>
-            <a href="pmb.html">
-              <span>Beasiswa &amp; Bantuan Biaya Kuliah</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a href="fakultas.html">
-              <span>Kurikulum Merdeka &amp; Pertukaran Pelajar</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a href="kontak.html">
-              <span>Konsultasi Pemilihan Jurusan</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-        </ul>
-        <div>
-          <a class="btn-link" href="pmb.html">Selengkapnya tentang Perkuliahan &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Jenjang Studi -->
-    <section class="section study-levels">
-      <div class="container reveal">
-        <h2 class="section-title">Jenjang Studi</h2>
-        <p class="section-subtitle">Pilih jalur pendidikan yang sesuai dengan target akademik dan profesionalmu.</p>
-        <ul class="study-areas">
-          <li>
-            <a class="link-row" href="fakultas.html">
-              <span class="link-row-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                </svg>
-              </span>
-              <span>Program Sarjana (S1)</span>
-              <span class="link-row-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </li>
-          <li>
-            <a class="link-row" href="fakultas.html">
-              <span class="link-row-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="12" cy="8" r="6"></circle>
-                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
-                </svg>
-              </span>
-              <span>Program Pascasarjana (S2 &amp; Riset)</span>
-              <span class="link-row-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </li>
-          <li>
-            <a class="link-row" href="fakultas.html">
-              <span class="link-row-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
-                  <line x1="7" y1="8" x2="17" y2="8"></line>
-                  <line x1="7" y1="12" x2="13" y2="12"></line>
-                </svg>
-              </span>
-              <span>Program Vokasi Terapan (D4)</span>
-              <span class="link-row-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </li>
-          <li>
-            <a class="link-row" href="pmb.html">
-              <span class="link-row-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-                </svg>
-              </span>
-              <span>Kursus Singkat &amp; Sertifikasi Digital</span>
-              <span class="link-row-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 5. Split Feature: Tentang Kami -->
-    <section class="split-feature split-feature--slate">
-      <div class="split-media">
-        <img
-          src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80"
-          alt="Gedung utama kampus Institut Literasi Digidaw yang megah dan asri"
-          loading="lazy"
-        >
-      </div>
-      <div class="split-body reveal">
-        <span class="split-eyebrow">Mengenal ILD</span>
-        <h2 class="section-title">Tentang Kami</h2>
-        <p>
-          Institut Literasi Digidaw memadukan tradisi keilmuan yang kokoh dengan kecakapan digital mutakhir untuk melahirkan generasi pemimpin yang kritis, beretika, dan adaptif.
-        </p>
-        <ul class="feature-links">
-          <li>
-            <a href="profil.html">
-              <span>Sejarah, Visi &amp; Misi Kampus</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a href="profil.html">
-              <span>Struktur Pimpinan &amp; Tata Kelola</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a href="fakultas.html">
-              <span>Daftar Fakultas &amp; Pusat Studi</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a href="profil.html">
-              <span>Fasilitas Kampus &amp; Ruang Terbuka Hijau</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-        </ul>
-        <div>
-          <a class="btn-link" href="profil.html">Baca Profil Lengkap ILD &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Statistik & Prestasi -->
-    <section class="section stats-strip" aria-label="Pencapaian kampus">
-      <div class="container">
-        <div class="grid-2 reveal">
-          <article class="stat-card">
-            <div class="stat-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
-                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
-                <path d="M4 22h16"></path>
-                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
-                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
-                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
-              </svg>
-            </div>
-            <div>
-              <h3 class="stat-value">Top 10 Nasional</h3>
-              <p class="stat-desc">
-                Diakui sebagai salah satu kampus unggul dalam pengembangan literasi digital, riset terapan, dan tata kelola inovasi.
-              </p>
+            <div class="news-body">
+              <time datetime="2026-11-28">28 November 2026</time>
+              <h3><a href="pmb.html#berita-agenda">Simposium Literasi Digital Nasional 2026 Resmi Dibuka</a></h3>
+              <p>Akademisi dan praktisi media berkumpul membahas masa depan verifikasi informasi publik.</p>
             </div>
           </article>
-
-          <article class="stat-card">
-            <div class="stat-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
-              </svg>
+          <article class="news-card reveal" style="--i: 1">
+            <a class="news-media" href="pmb.html#berita-agenda" tabindex="-1" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1531545514256-b1400bc00f31?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
+              <span class="news-pill">Prestasi</span>
+            </a>
+            <div class="news-body">
+              <time datetime="2026-11-20">20 November 2026</time>
+              <h3><a href="pmb.html#berita-agenda">Mahasiswa ILD Juara 1 Hackathon Literasi Digital</a></h3>
+              <p>Aplikasi pendeteksi hoaks buatan mahasiswa Informatika meraih penghargaan tertinggi.</p>
             </div>
-            <div>
-              <h3 class="stat-value">96% Lulusan Terserap</h3>
-              <p class="stat-desc">
-                Mayoritas lulusan ILD bekerja atau mendirikan rintisan digital dalam 6 bulan pertama setelah wisuda.
-              </p>
+          </article>
+          <article class="news-card reveal" style="--i: 2">
+            <a class="news-media" href="pmb.html#jalur-seleksi" tabindex="-1" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
+              <span class="news-pill">Beasiswa</span>
+            </a>
+            <div class="news-body">
+              <time datetime="2026-11-12">12 November 2026</time>
+              <h3><a href="pmb.html#jalur-seleksi">Beasiswa Talenta Emas Gelombang 1 Dibuka</a></h3>
+              <p>Potongan biaya kuliah hingga 100% untuk calon mahasiswa berprestasi tahun 2026.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 7. Riset & Inovasi -->
-    <section class="section research-section">
-      <div class="container">
-        <div class="reveal">
-          <h2 class="section-title">Riset &amp; Inovasi Kami</h2>
-          <p class="section-subtitle">
-            Kolaborasi lintas disiplin antara dosen, mahasiswa, dan mitra industri untuk menjawab tantangan masyarakat modern.
-          </p>
-        </div>
-
-        <div class="grid-3">
-          <article class="card reveal">
-            <div class="research-card-media">
-              <img
-                src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-                alt="Peneliti menguji perangkat kecerdasan buatan di laboratorium"
-                loading="lazy"
-              >
-            </div>
-            <div class="card-body">
-              <span class="card-tag">Pusat Riset AI</span>
-              <h3 class="card-title"><a href="fakultas.html">Etika Kecerdasan Buatan untuk Pendidikan</a></h3>
-              <p class="card-excerpt">
-                Mengembangkan kerangka kerja penggunaan AI yang transparan, aman, dan inklusif bagi sekolah dan perguruan tinggi di Indonesia.
-              </p>
-              <a class="btn-link" href="fakultas.html">Baca riset &rarr;</a>
-            </div>
-          </article>
-
-          <article class="card reveal">
-            <div class="research-card-media">
-              <img
-                src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80"
-                alt="Koleksi arsip dan perpustakaan literasi digital"
-                loading="lazy"
-              >
-            </div>
-            <div class="card-body">
-              <span class="card-tag">Literasi Nusantara</span>
-              <h3 class="card-title"><a href="profil.html">Digitalisasi Naskah &amp; Budaya Lokal</a></h3>
-              <p class="card-excerpt">
-                Pelestarian arsip pengetahuan daerah ke dalam repositori terbuka agar mudah diakses generasi muda di seluruh dunia.
-              </p>
-              <a class="btn-link" href="profil.html">Baca riset &rarr;</a>
-            </div>
-          </article>
-
-          <article class="card reveal">
-            <div class="research-card-media">
-              <img
-                src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80"
-                alt="Visualisasi keamanan jaringan dan ketahanan siber"
-                loading="lazy"
-              >
-            </div>
-            <div class="card-body">
-              <span class="card-tag">Ketahanan Siber</span>
-              <h3 class="card-title"><a href="fakultas.html">Keamanan Data Publik &amp; Privasi Warga</a></h3>
-              <p class="card-excerpt">
-                Pengujian sistem keamanan layanan publik digital untuk memperkuat perlindungan data pribadi di era transformasi digital.
-              </p>
-              <a class="btn-link" href="fakultas.html">Baca riset &rarr;</a>
-            </div>
-          </article>
-        </div>
+    <!-- 9. CTA PMB -->
+    <section class="cta" aria-label="Ajakan mendaftar">
+      <div class="cta-bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1607013407627-6ee814329547?auto=format&fit=crop&w=1920&q=80" alt="" loading="lazy">
       </div>
-    </section>
-
-    <!-- 8. Split Feature: Alumni (Teks Kiri, Foto Kanan) -->
-    <section class="split-feature split-feature--white split-feature--reverse">
-      <div class="split-media">
-        <img
-          src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1200&q=80"
-          alt="Para alumni dan mahasiswa berkolaborasi dalam acara komunitas kampus"
-          loading="lazy"
-        >
-      </div>
-      <div class="split-body reveal">
-        <span class="split-eyebrow">Jejaring Lulusan</span>
-        <h2 class="section-title">Alumni</h2>
-        <p>
-          Lebih dari 28.000 alumni Institut Literasi Digidaw berkiprah sebagai inovator teknologi, pendidik, peneliti, dan penggerak industri kreatif di dalam maupun luar negeri.
-        </p>
-        <ul class="feature-links">
-          <li>
-            <a href="profil.html">
-              <span>Ikatan Alumni Digidaw (IAD)</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a href="profil.html">
-              <span>Program Mentoring Karier Mahasiswa</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a href="kontak.html">
-              <span>Legalisir &amp; Layanan Alumni</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-        </ul>
-        <div>
-          <a class="btn-link" href="profil.html">Jelajahi Komunitas Alumni &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. Split Feature: Kemitraan -->
-    <section class="split-feature split-feature--warm">
-      <div class="split-media">
-        <img
-          src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80"
-          alt="Tim peneliti dan mitra industri berdiskusi di laboratorium rekayasa"
-          loading="lazy"
-        >
-      </div>
-      <div class="split-body reveal">
-        <span class="split-eyebrow">Kolaborasi Ekosistem</span>
-        <h2 class="section-title">Kemitraan</h2>
-        <p>
-          Kami membuka kerja sama strategis bersama perusahaan teknologi, instansi pemerintah, dan universitas mitra global untuk program magang, riset terapan, hingga rekrutmen talenta.
-        </p>
-        <ul class="feature-links">
-          <li>
-            <a href="kontak.html">
-              <span>Kolaborasi Riset &amp; Pengembangan Produk</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a href="fakultas.html">
-              <span>Magang Industri &amp; Pusat Karier</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a href="pmb.html">
-              <span>Beasiswa Mitra Korporasi</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a href="kontak.html">
-              <span>Ajukan Kemitraan Baru</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </li>
-        </ul>
-        <div>
-          <a class="btn-link" href="kontak.html">Bermitra dengan ILD &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 10. Berita & Pendapat -->
-    <section class="section news-section">
-      <div class="container">
-        <div class="reveal">
-          <h2 class="section-title">Berita &amp; Pendapat</h2>
-          <p class="section-subtitle">
-            Kabar terbaru seputar prestasi mahasiswa, inovasi kampus, serta opini akademisi Institut Literasi Digidaw.
-          </p>
-        </div>
-
-        <div class="grid-3">
-          <article class="card reveal">
-            <div class="news-card-media">
-              <img
-                src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=900&q=80"
-                alt="Pembicara menyampaikan materi di seminar literasi nasional"
-                loading="lazy"
-              >
-            </div>
-            <div class="card-body">
-              <div class="news-meta">
-                <span class="news-pill">Kampus</span>
-                <time datetime="2026-11-28">28 Nov 2026</time>
-              </div>
-              <h3 class="card-title"><a href="pmb.html">Simposium Literasi Digital Nasional 2026 Resmi Dibuka</a></h3>
-              <p class="card-excerpt">
-                Ratusan akademisi dan praktisi media berkumpul di auditorium utama ILD membahas masa depan verifikasi informasi publik.
-              </p>
-              <a class="btn-link" href="pmb.html">Baca berita &rarr;</a>
-            </div>
-          </article>
-
-          <article class="card reveal">
-            <div class="news-card-media">
-              <img
-                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80"
-                alt="Tim mahasiswa mengerjakan prototipe teknologi dalam kompetisi"
-                loading="lazy"
-              >
-            </div>
-            <div class="card-body">
-              <div class="news-meta">
-                <span class="news-pill">Prestasi</span>
-                <time datetime="2026-11-20">20 Nov 2026</time>
-              </div>
-              <h3 class="card-title"><a href="fakultas.html">Tim Mahasiswa Sains Data Raih Juara 1 Hackathon Asia</a></h3>
-              <p class="card-excerpt">
-                Inovasi aplikasi deteksi disinformasi real-time membawa delegasi mahasiswa ILD meraih penghargaan tertinggi tingkat regional.
-              </p>
-              <a class="btn-link" href="fakultas.html">Baca berita &rarr;</a>
-            </div>
-          </article>
-
-          <article class="card reveal">
-            <div class="news-card-media">
-              <img
-                src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80"
-                alt="Suasana kelas interaktif bersama dosen tamu"
-                loading="lazy"
-              >
-            </div>
-            <div class="card-body">
-              <div class="news-meta">
-                <span class="news-pill">Beasiswa</span>
-                <time datetime="2026-11-12">12 Nov 2026</time>
-              </div>
-              <h3 class="card-title"><a href="pmb.html">Pendaftaran Beasiswa Talenta Emas Gelombang 1 Dibuka</a></h3>
-              <p class="card-excerpt">
-                Kesempatan potongan biaya kuliah hingga 100% bagi calon mahasiswa berprestasi akademik maupun non-akademik tahun 2026.
-              </p>
-              <a class="btn-link" href="pmb.html">Baca berita &rarr;</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 11. Hubungi Kami -->
-    <section class="section contact-strip">
-      <div class="container">
-        <div class="reveal">
-          <h2 class="section-title">Hubungi Kami</h2>
-          <p class="section-subtitle">Butuh informasi lebih lanjut? Tim layanan informasi kami siap membantu.</p>
-        </div>
-
-        <div class="grid-3 reveal">
-          <article class="contact-card">
-            <div class="contact-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-              </svg>
-            </div>
-            <h3>Calon Mahasiswa</h3>
-            <p>Informasi pendaftaran, syarat jalur seleksi, jadwal Info Day, serta konsultasi beasiswa PMB 2026.</p>
-            <a class="btn-link" href="pmb.html">Pusat Informasi PMB &rarr;</a>
-          </article>
-
-          <article class="contact-card">
-            <div class="contact-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-              </svg>
-            </div>
-            <h3>Mahasiswa Aktif</h3>
-            <p>Layanan administrasi akademik, kartu mahasiswa, jadwal kuliah, serta bimbingan kemahasiswaan.</p>
-            <a class="btn-link" href="kontak.html">Hubungi Layanan Kampus &rarr;</a>
-          </article>
-
-          <article class="contact-card">
-            <div class="contact-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="12" cy="12" r="10"></circle>
-                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
-                <line x1="12" y1="17" x2="12.01" y2="17"></line>
-              </svg>
-            </div>
-            <h3>Pertanyaan Umum &amp; Mitra</h3>
-            <p>Lokasi kampus, kunjungan instansi, kerja sama media, atau pengajuan kemitraan riset.</p>
-            <a class="btn-link" href="kontak.html">Kirim Pesan &amp; Peta Kampus &rarr;</a>
-          </article>
+      <div class="container cta-inner reveal reveal--zoom">
+        <img class="cta-logo" src="assets/beranda/logo-ild.jpg" alt="" width="84" height="84" loading="lazy">
+        <h2>Siap Jadi Bagian dari ILD?</h2>
+        <p>Pendaftaran Mahasiswa Baru 2026/2027 sudah dibuka. Amankan kursimu sekarang!</p>
+        <div class="cta-actions">
+          <a class="btn btn-gold btn-lg" href="pmb.html#formulir-pmb">Daftar Sekarang</a>
+          <a class="btn btn-outline-light btn-lg" href="kontak.html">Tanya Admin</a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- 12. Global Commitment Banner -->
-  <section class="commitment-banner" aria-label="Komitmen Institut Literasi Digidaw">
-    <div class="container commitment-inner">
-      <div class="commitment-copy">
-        <p>
-          Institut Literasi Digidaw berkomitmen menjaga integritas keilmuan, kebebasan berpikir kritis, dan pemanfaatan teknologi yang berdampak bagi kemajuan bangsa dan masyarakat dunia.
-        </p>
-        <a class="commitment-link" href="profil.html">Pelajari nilai dan komitmen kami &rarr;</a>
-      </div>
-      <div class="commitment-brand">
-        <img src="assets/beranda/logo-ild.jpg" alt="Lambang Institut Literasi Digidaw" width="72" height="72" loading="lazy">
-        <div class="commitment-brand-name">
-          Institut Literasi Digidaw
-          <span>Berilmu • Beretika • Mendunia</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Global Footer -->
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <a class="footer-logo" href="index.html">
+            <img src="assets/beranda/logo-ild.jpg" alt="" width="52" height="52" loading="lazy">
+            <span>Institut Literasi Digidaw</span>
+          </a>
+          <p>Kampus fiktif yang dibuat untuk tugas mata kuliah Literasi Digital. Bukan website resmi institusi mana pun.</p>
+        </div>
         <div class="footer-col">
-          <h3>Tentang ILD</h3>
+          <h3>Navigasi</h3>
           <ul>
-            <li><a href="profil.html">Profil &amp; Sejarah</a></li>
-            <li><a href="profil.html">Visi &amp; Misi</a></li>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
             <li><a href="fakultas.html">Fakultas &amp; Prodi</a></li>
-            <li><a href="profil.html">Prestasi Kampus</a></li>
+            <li><a href="pmb.html">Info PMB</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h3>Akademik &amp; PMB</h3>
+          <h3>Info PMB</h3>
           <ul>
-            <li><a href="pmb.html">Penerimaan Mahasiswa Baru</a></li>
-            <li><a href="pmb.html">Jalur Beasiswa</a></li>
-            <li><a href="fakultas.html">Kalender Akademik</a></li>
-            <li><a href="fakultas.html">Perpustakaan Digital</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h3>Kehidupan Kampus</h3>
-          <ul>
-            <li><a href="profil.html">Organisasi Mahasiswa</a></li>
-            <li><a href="pmb.html">Berita &amp; Agenda</a></li>
-            <li><a href="profil.html">Pusat Riset &amp; Inovasi</a></li>
-            <li><a href="kontak.html">Layanan Konseling</a></li>
+            <li><a href="pmb.html#jadwal-pmb">Jadwal Pendaftaran</a></li>
+            <li><a href="pmb.html#jalur-seleksi">Jalur &amp; Beasiswa</a></li>
+            <li><a href="pmb.html#biaya-kuliah">Biaya Kuliah</a></li>
+            <li><a href="pmb.html#formulir-pmb">Formulir Pendaftaran</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h3>Hubungi Kami</h3>
           <ul>
-            <li><a href="kontak.html">Jl. Literasi Digital No. 45, Indonesia</a></li>
+            <li>Jl. Literasi Digital No. 45, Indonesia</li>
             <li><a href="mailto:halo@digidaw.ac.id">halo@digidaw.ac.id</a></li>
-            <li><a href="tel:+62215550123">(021) 555-0123</a></li>
-            <li><a href="kontak.html">Peta &amp; Jam Layanan</a></li>
+            <li><a href="kontak.html">Formulir Kontak &amp; Peta</a></li>
           </ul>
         </div>
       </div>
 
-      <div class="footer-meta">
-        <div class="footer-socials" aria-label="Media sosial Institut Literasi Digidaw">
-          <a class="social-link" href="kontak.html" aria-label="Instagram Institut Literasi Digidaw">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-            </svg>
-          </a>
-          <a class="social-link" href="kontak.html" aria-label="YouTube Institut Literasi Digidaw">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
-              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
-            </svg>
-          </a>
-          <a class="social-link" href="kontak.html" aria-label="LinkedIn Institut Literasi Digidaw">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-              <rect x="2" y="9" width="4" height="12"></rect>
-              <circle cx="4" cy="4" r="2"></circle>
-            </svg>
-          </a>
-        </div>
-
-        <div class="footer-badges">
-          <span class="footer-badge">Terakreditasi Unggul</span>
-          <span class="footer-badge">ISO 21001 Pendidikan</span>
-          <span class="footer-badge">Kampus Hijau Digital</span>
-        </div>
-      </div>
-
       <div class="footer-bottom">
-        <p style="margin: 0;">&copy; 2026 Institut Literasi Digidaw. Seluruh hak cipta dilindungi.</p>
-        <div class="footer-legal">
-          <a href="profil.html">Kebijakan Privasi</a>
-          <a href="profil.html">Aksesibilitas</a>
-          <a href="kontak.html">Peta Situs</a>
-        </div>
+        <p style="margin: 0;">&copy; 2026 Institut Literasi Digidaw. Dibuat untuk tugas mata kuliah Literasi Digital.</p>
+        <p style="margin: 0;">Foto: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
       </div>
     </div>
   </footer>
 
-  <!-- Floating Back-to-Top Button -->
   <button class="back-to-top" type="button" aria-label="Kembali ke atas">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-      <polyline points="18 15 12 9 6 15"></polyline>
-    </svg>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
   </button>
 
   <script src="js/script.js"></script>
