@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c0000"/>
+      <stop offset="50%" stop-color="#800000"/>
+      <stop offset="100%" stop-color="#5c0000"/>
+    </linearGradient>
+    <style>
+      .w1 { animation: shift 7s ease-in-out infinite alternate; }
+      .w2 { animation: shift 10s ease-in-out infinite alternate-reverse; }
+      @keyframes shift {
+        from { transform: translateX(-20px); }
+        to { transform: translateX(20px); }
+      }
+    </style>
+  </defs>
+  <path class="w1" d="M-30 55 Q 200 15 450 52 T 900 48 T 1240 55 L 1240 110 L -30 110 Z" fill="#e5c57a" fill-opacity="0.35"/>
+  <path class="w2" d="M-30 68 Q 260 32 540 66 T 980 62 T 1240 68 L 1240 110 L -30 110 Z" fill="url(#fg)"/>
+  <text x="600" y="88" text-anchor="middle" fill="#e5c57a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.6">Institut Literasi Digidaw • Dibuat untuk Tugas Mata Kuliah Literasi Digital</text>
+</svg>

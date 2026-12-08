@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Institut Literasi Digidaw Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d0000"/>
+      <stop offset="55%" stop-color="#800000"/>
+      <stop offset="100%" stop-color="#5c0000"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e5c57a"/>
+      <stop offset="50%" stop-color="#fff0c2"/>
+      <stop offset="100%" stop-color="#e5c57a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e5c57a" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#e5c57a" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .orbit-1 {
+        transform-origin: 990px 160px;
+        animation: spin 26s linear infinite;
+      }
+      .orbit-2 {
+        transform-origin: 990px 160px;
+        animation: spin-rev 18s linear infinite;
+      }
+      .pulse {
+        animation: pulse 3.6s ease-in-out infinite;
+      }
+      .float-1 {
+        animation: floatY 4.5s ease-in-out infinite;
+      }
+      .float-2 {
+        animation: floatY 5.5s ease-in-out 0.8s infinite;
+      }
+      .wave {
+        animation: waveSlide 9s ease-in-out infinite alternate;
+      }
+      .shine {
+        animation: shineMove 4.5s ease-in-out infinite;
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spin-rev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.9; }
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-9px); }
+      }
+      @keyframes waveSlide {
+        from { transform: translateX(-25px); }
+        to { transform: translateX(25px); }
+      }
+      @keyframes shineMove {
+        0%, 100% { opacity: 0.88; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#e5c57a" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 80 H1200 M0 160 H1200 M0 240 H1200"/>
+    <path d="M200 0 V320 M400 0 V320 M600 0 V320 M800 0 V320 M1000 0 V320"/>
+  </g>
+
+  <!-- Bottom animated wave -->
+  <path class="wave" d="M-40 270 Q 180 230 420 268 T 880 264 T 1260 270 L 1260 340 L -40 340 Z" fill="#e5c57a" fill-opacity="0.1"/>
+  <path class="wave" d="M-40 286 Q 220 255 500 286 T 980 282 T 1260 286 L 1260 340 L -40 340 Z" fill="#e5c57a" fill-opacity="0.16"/>
+
+  <!-- Right decorative orbits -->
+  <circle cx="990" cy="160" r="145" fill="url(#glow)" class="pulse"/>
+  <circle cx="990" cy="160" r="118" fill="none" stroke="#e5c57a" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="10 8" class="orbit-1"/>
+  <circle cx="990" cy="160" r="88" fill="none" stroke="#e5c57a" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="5 6" class="orbit-2"/>
+
+  <!-- Emblem shield icon inside orbit -->
+  <g class="float-1">
+    <path d="M990 105 L1035 123 V162 C1035 192 1014 214 990 224 C966 214 945 192 945 162 V123 Z" fill="#5c0000" stroke="#e5c57a" stroke-width="3"/>
+    <path d="M972 152 H1008 M972 164 H1008 M990 132 V188" stroke="#e5c57a" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="990" cy="132" r="5" fill="#fff0c2"/>
+  </g>
+
+  <!-- Floating particles -->
+  <g fill="#e5c57a" class="float-2">
+    <circle cx="845" cy="82" r="4" fill-opacity="0.8"/>
+    <circle cx="1115" cy="94" r="3" fill-opacity="0.65"/>
+    <circle cx="860" cy="238" r="3.5" fill-opacity="0.7"/>
+    <circle cx="1125" cy="222" r="5" fill-opacity="0.75"/>
+  </g>
+
+  <!-- Pill badge -->
+  <rect x="64" y="56" width="335" height="32" rx="16" fill="#5c0000" stroke="#e5c57a" stroke-opacity="0.65" stroke-width="1.2"/>
+  <circle cx="84" cy="72" r="4.5" fill="#e5c57a" class="pulse"/>
+  <text x="98" y="77" fill="#e5c57a" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2">TUGAS MATA KULIAH LITERASI DIGITAL</text>
+
+  <!-- Main Title -->
+  <text x="64" y="142" fill="#ffffff" font-family="Georgia, Times New Roman, serif" font-size="44" font-weight="700" class="shine">Institut Literasi Digidaw</text>
+  <text x="64" y="182" fill="url(#goldGrad)" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="24" font-weight="600">Unggul • Kritis • Digital</text>
+
+  <!-- Subtitle -->
+  <text x="64" y="222" fill="#f3e9dc" font-family="Segoe UI, Arial, sans-serif" font-size="16" opacity="0.92">Website Portal Kampus Fiktif • HTML5, CSS3 &amp; Vanilla JavaScript</text>
+
+  <!-- Accent line -->
+  <rect x="64" y="246" width="120" height="4" rx="2" fill="url(#goldGrad)"/>
+</svg>
