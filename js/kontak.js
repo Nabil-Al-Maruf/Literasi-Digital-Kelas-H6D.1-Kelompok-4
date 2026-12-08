@@ -3,17 +3,24 @@
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Validasi & Simulasi Pengiriman Formulir Kontak
+  // Ganti dengan alamat email tujuan Anda
+  const EMAIL_TUJUAN = 'usmanhabibi59@gmail.com';
+
+  // 1. Validasi & Pengiriman Formulir Kontak Langsung ke Email (FormSubmit AJAX)
   const form = document.getElementById('contact-form');
   const feedback = document.getElementById('form-feedback');
 
   if (form && feedback) {
-    form.addEventListener('submit', (event) => {
+    const submitBtn = form.querySelector('.btn-submit');
+
+    form.addEventListener('submit', async (event) => {
       event.preventDefault();
 
       const nama = form.nama.value.trim();
       const email = form.email.value.trim();
+      const telepon = form.telepon.value.trim() || '-';
       const topik = form.topik.value;
+      const topikLabel = form.topik.options[form.topik.selectedIndex]?.text || topik;
       const pesan = form.pesan.value.trim();
 
       if (!nama || !email || !topik || !pesan) {
@@ -31,10 +38,46 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      feedback.textContent = `Terima kasih, ${nama}. Pesan Anda telah kami terima dan akan segera ditindaklanjuti oleh tim layanan ILD.`;
-      feedback.className = 'form-feedback is-success';
-      feedback.hidden = false;
-      form.reset();
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Mengirim...';
+      }
+
+      try {
+        const response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(EMAIL_TUJUAN)}`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json'
+          },
+          body: JSON.stringify({
+            _subject: `[Kontak Website ILD] ${topikLabel} - ${nama}`,
+            Nama: nama,
+            Email: email,
+            'Telepon / WhatsApp': telepon,
+            Topik: topikLabel,
+            Pesan: pesan
+          })
+        });
+
+        if (!response.ok) {
+          throw new Error('Gagal mengirim pesan.');
+        }
+
+        feedback.textContent = `Terima kasih, ${nama}. Pesan Anda berhasil dikirim ke tim layanan ILD.`;
+        feedback.className = 'form-feedback is-success';
+        feedback.hidden = false;
+        form.reset();
+      } catch (error) {
+        feedback.textContent = 'Maaf, terjadi kendala saat mengirim pesan. Silakan coba lagi beberapa saat.';
+        feedback.className = 'form-feedback is-error';
+        feedback.hidden = false;
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Kirim Pesan Sekarang';
+        }
+      }
     });
   }
 
