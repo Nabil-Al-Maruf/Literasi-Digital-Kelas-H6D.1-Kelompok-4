@@ -44,20 +44,20 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       try {
-        const response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(EMAIL_TUJUAN)}`, {
+        const formData = new FormData();
+        formData.append('_subject', `[Kontak Website ILD] ${topikLabel} - ${nama}`);
+        formData.append('Nama', nama);
+        formData.append('Email', email);
+        formData.append('Telepon / WhatsApp', telepon);
+        formData.append('Topik', topikLabel);
+        formData.append('Pesan', pesan);
+
+        const response = await fetch(`https://formsubmit.co/ajax/${EMAIL_TUJUAN}`, {
           method: 'POST',
           headers: {
-            'Content-Type': 'application/json',
             Accept: 'application/json'
           },
-          body: JSON.stringify({
-            _subject: `[Kontak Website ILD] ${topikLabel} - ${nama}`,
-            Nama: nama,
-            Email: email,
-            'Telepon / WhatsApp': telepon,
-            Topik: topikLabel,
-            Pesan: pesan
-          })
+          body: formData
         });
 
         if (!response.ok) {
