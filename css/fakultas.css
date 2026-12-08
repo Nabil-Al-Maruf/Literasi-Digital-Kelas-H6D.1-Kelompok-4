@@ -19,9 +19,11 @@
    Page Hero
    -------------------------------------------------------------------------- */
 .fakultas-hero {
-  background: linear-gradient(135deg, var(--maroon-dark) 0%, var(--maroon) 65%, var(--maroon-light) 100%);
+  background:
+    linear-gradient(135deg, rgb(92 0 0 / 0.88) 0%, rgb(128 0 0 / 0.82) 65%, rgb(163 22 22 / 0.78) 100%),
+    url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1600&q=80') center / cover no-repeat;
   color: var(--surface);
-  padding-block: clamp(2.5rem, 5vw, 4rem);
+  padding-block: clamp(3rem, 6vw, 4.75rem);
   position: relative;
 }
 
@@ -259,13 +261,43 @@
   border: 1px solid var(--border);
   border-top: 4px solid var(--maroon);
   border-radius: var(--radius-md);
-  padding: 1.35rem;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 1rem;
   box-shadow: var(--shadow-sm);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.prodi-card-media {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: var(--surface-muted);
+}
+
+.prodi-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.prodi-card:hover .prodi-card-media img {
+  transform: scale(1.04);
+}
+
+.prodi-card-body {
+  padding: 1.25rem 1.35rem 0;
+}
+
+.prodi-card-footer {
+  padding: 0.85rem 1.35rem 1.25rem;
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-top: 1px solid var(--border);
 }
 
 .prodi-card:hover {
