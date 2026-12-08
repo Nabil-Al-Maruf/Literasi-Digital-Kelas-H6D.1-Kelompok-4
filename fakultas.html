@@ -3,12 +3,255 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fakultas & Prodi - Web Kampus</title>
+  <title>Fakultas &amp; Prodi — Institut Literasi Digidaw</title>
+  <meta name="description" content="Daftar lengkap fakultas, program studi unggulan, akreditasi, dan prospek karier di Institut Literasi Digidaw.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/fakultas.css">
 </head>
 <body>
-  <!-- Anggota 3 - Fakultas & Prodi -->
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html">
+        <img src="assets/beranda/logo-ild.jpg" alt="Logo Institut Literasi Digidaw" width="46" height="46">
+        <span class="site-logo-text">
+          <span class="site-logo-title">Institut Literasi Digidaw</span>
+          <span class="site-logo-sub">Unggul • Kritis • Digital</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="fakultas.html" aria-current="page">Fakultas &amp; Prodi</a></li>
+          <li><a href="pmb.html">Info PMB</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+          <li><a class="nav-cta" href="pmb.html#formulir-pmb">Daftar Sekarang</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- 1. Page Hero -->
+    <section class="fakultas-hero" aria-label="Pengantar Fakultas dan Program Studi">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Fakultas &amp; Prodi</span>
+        </nav>
+        <div class="fakultas-hero-content">
+          <span class="hero-badge">4 Fakultas • 12 Program Studi</span>
+          <h1>Fakultas &amp; Program Studi</h1>
+          <p>
+            Kurikulum berbasis riset, literasi digital, dan kolaborasi industri untuk menyiapkan lulusan yang adaptif, kritis, dan berdampak.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Ringkasan Statistik Akademik -->
+    <section class="stats-strip" aria-label="Statistik akademik">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <span class="stat-value">4</span>
+          <span class="stat-label">Fakultas Unggulan</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">12</span>
+          <span class="stat-label">Program Studi</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">92%</span>
+          <span class="stat-label">Terakreditasi Unggul &amp; A</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">18+</span>
+          <span class="stat-label">Laboratorium Riset</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Filter & Pencarian Program Studi -->
+    <section class="prodi-explorer" aria-labelledby="judul-eksplorasi">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="judul-eksplorasi">Eksplorasi Program Studi</h2>
+          <p>Pilih fakultas, jenjang pendidikan, atau cari program studi sesuai minat Anda.</p>
+        </div>
+
+        <div class="filter-panel">
+          <div class="faculty-tabs" role="tablist" aria-label="Filter berdasarkan fakultas">
+            <button class="filter-tab is-active" type="button" data-faculty="all" aria-selected="true">Semua Fakultas</button>
+            <button class="filter-tab" type="button" data-faculty="fik" aria-selected="false">Ilmu Komputer &amp; Literasi Digital</button>
+            <button class="filter-tab" type="button" data-faculty="fkm" aria-selected="false">Komunikasi &amp; Media</button>
+            <button class="filter-tab" type="button" data-faculty="feb" aria-selected="false">Ekonomi &amp; Bisnis Digital</button>
+            <button class="filter-tab" type="button" data-faculty="fds" aria-selected="false">Desain &amp; Seni Kreatif</button>
+          </div>
+
+          <div class="filter-controls">
+            <div class="level-filter">
+              <label for="filter-jenjang">Jenjang:</label>
+              <select id="filter-jenjang">
+                <option value="all">Semua Jenjang</option>
+                <option value="S1">Sarjana (S1)</option>
+                <option value="D4">Sarjana Terapan (D4)</option>
+                <option value="S2">Magister (S2)</option>
+              </select>
+            </div>
+
+            <div class="search-box">
+              <label class="sr-only" for="search-prodi">Cari program studi</label>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input id="search-prodi" type="search" placeholder="Cari nama prodi atau keahlian...">
+            </div>
+          </div>
+        </div>
+
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+
+        <!-- Grid Kartu Program Studi -->
+        <div class="prodi-grid" id="prodi-grid"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="empty-state" hidden>
+          <h3>Program studi tidak ditemukan</h3>
+          <p>Coba ubah kata kunci pencarian atau reset filter fakultas dan jenjang.</p>
+          <button class="btn-reset" id="reset-filter" type="button">Reset Filter</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CTA Banner PMB -->
+    <section class="fakultas-cta" aria-label="Pendaftaran mahasiswa baru">
+      <div class="container cta-box">
+        <div class="cta-text">
+          <h2>Siap Menentukan Pilihan Akademik Anda?</h2>
+          <p>Konsultasikan minat studi Anda bersama tim admisi atau langsung daftar melalui portal PMB 2026.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn-primary-gold" href="pmb.html">Daftar PMB 2026</a>
+          <a class="btn-outline-light" href="kontak.html">Konsultasi Prodi</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Detail Program Studi -->
+  <dialog class="prodi-modal" id="prodi-modal" aria-labelledby="modal-title">
+    <div class="modal-surface">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Tutup detail program studi">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <div class="modal-badges">
+          <span class="badge-jenjang" id="modal-jenjang"></span>
+          <span class="badge-akreditasi" id="modal-akreditasi"></span>
+        </div>
+        <p class="modal-faculty" id="modal-faculty"></p>
+        <h2 id="modal-title"></h2>
+        <p class="modal-degree" id="modal-degree"></p>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-desc" id="modal-desc"></p>
+
+        <div class="modal-section">
+          <h3>Fokus Kurikulum Unggulan</h3>
+          <ul id="modal-curriculum"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h3>Prospek Karier Lulusan</h3>
+          <div class="career-tags" id="modal-careers"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a class="btn-primary-maroon" href="pmb.html">Daftar Prodi Ini</a>
+        <button class="btn-secondary-outline" id="modal-close-btn" type="button">Tutup</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <a class="footer-logo" href="index.html">
+            <img src="assets/beranda/logo-ild.jpg" alt="" width="52" height="52" loading="lazy">
+            <span>Institut Literasi Digidaw</span>
+          </a>
+          <p>Kampus fiktif yang dibuat untuk tugas mata kuliah Literasi Digital. Bukan website resmi institusi mana pun.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="fakultas.html">Fakultas &amp; Prodi</a></li>
+            <li><a href="pmb.html">Info PMB</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Info PMB</h3>
+          <ul>
+            <li><a href="pmb.html#jadwal-pmb">Jadwal Pendaftaran</a></li>
+            <li><a href="pmb.html#jalur-seleksi">Jalur &amp; Beasiswa</a></li>
+            <li><a href="pmb.html#biaya-kuliah">Biaya Kuliah</a></li>
+            <li><a href="pmb.html#formulir-pmb">Formulir Pendaftaran</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Hubungi Kami</h3>
+          <ul>
+            <li>Jl. Literasi Digital No. 45, Indonesia</li>
+            <li><a href="mailto:halo@digidaw.ac.id">halo@digidaw.ac.id</a></li>
+            <li><a href="kontak.html">Formulir Kontak &amp; Peta</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin: 0;">&copy; 2026 Institut Literasi Digidaw. Dibuat untuk tugas mata kuliah Literasi Digital.</p>
+        <p style="margin: 0;">Foto: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button class="back-to-top" type="button" aria-label="Kembali ke atas">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
   <script src="js/script.js"></script>
   <script src="js/fakultas.js"></script>
 </body>

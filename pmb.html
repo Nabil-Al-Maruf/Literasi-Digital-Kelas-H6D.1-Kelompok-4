@@ -3,12 +3,690 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Penerimaan Mahasiswa Baru - Web Kampus</title>
+  <title>Info PMB &amp; Berita Kampus — Institut Literasi Digidaw</title>
+  <meta name="description" content="Portal Penerimaan Mahasiswa Baru (PMB) 2026 Institut Literasi Digidaw: jadwal gelombang, jalur seleksi, beasiswa, simulasi biaya kuliah, formulir pendaftaran, serta berita dan agenda kampus.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/pmb.css">
 </head>
 <body>
-  <!-- Anggota 4 - Penerimaan Mahasiswa Baru -->
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html">
+        <img src="assets/beranda/logo-ild.jpg" alt="Logo Institut Literasi Digidaw" width="46" height="46">
+        <span class="site-logo-text">
+          <span class="site-logo-title">Institut Literasi Digidaw</span>
+          <span class="site-logo-sub">Unggul • Kritis • Digital</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="fakultas.html">Fakultas &amp; Prodi</a></li>
+          <li><a href="pmb.html" aria-current="page">Info PMB</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+          <li><a class="nav-cta" href="#formulir-pmb">Daftar Sekarang</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- 1. Page Hero -->
+    <section class="page-hero" aria-label="Penerimaan Mahasiswa Baru Institut Literasi Digidaw">
+      <div class="page-hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=80"
+          alt="Calon mahasiswa berdiskusi di lingkungan kampus Institut Literasi Digidaw"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="container page-hero-grid">
+        <div class="page-hero-content">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Beranda</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Info PMB 2026</span>
+          </nav>
+          <span class="hero-badge">Penerimaan Mahasiswa Baru 2026/2027</span>
+          <h1>Langkah Awal Menjadi Talenta Digital Berintegritas</h1>
+          <p>
+            Temukan informasi lengkap jadwal seleksi, jalur masuk, Beasiswa Talenta Emas, simulasi biaya kuliah, serta berita dan agenda terbaru Institut Literasi Digidaw.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#formulir-pmb">Daftar PMB &amp; Info Day</a>
+            <a class="btn btn-outline-light" href="#jalur-seleksi">Lihat Jalur &amp; Beasiswa</a>
+          </div>
+        </div>
+
+        <aside class="hero-status-card" aria-label="Status pendaftaran aktif">
+          <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> Gelombang 1 Sedang Dibuka</span>
+          <h2>Pendaftaran TA 2026/2027</h2>
+          <ul class="hero-status-list">
+            <li>
+              <span>Batas Gelombang 1</span>
+              <strong>30 April 2026</strong>
+            </li>
+            <li>
+              <span>Info Day Kampus</span>
+              <strong>16 Mei 2026</strong>
+            </li>
+            <li>
+              <span>Kuota Beasiswa</span>
+              <strong>Hingga 100% UKT</strong>
+            </li>
+          </ul>
+          <a class="btn-link hero-status-link" href="#biaya-kuliah">Hitung simulasi biaya &rarr;</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Alur Pendaftaran & Jadwal Gelombang -->
+    <section id="jadwal-pmb" class="section" aria-labelledby="jadwal-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Alur &amp; Kalender Seleksi</span>
+          <h2 id="jadwal-title">4 Langkah Mudah Bergabung di ILD</h2>
+          <p>Seluruh proses pendaftaran dilakukan secara terpadu dan transparan, mulai dari pengisian data hingga pengumuman hasil seleksi.</p>
+        </div>
+
+        <ol class="steps-grid reveal">
+          <li class="step-card">
+            <span class="step-number">01</span>
+            <h3>Registrasi Minat &amp; Akun</h3>
+            <p>Isi formulir pendaftaran awal untuk memilih jenjang, program studi, dan jalur seleksi yang sesuai.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">02</span>
+            <h3>Lengkapi Berkas Daring</h3>
+            <p>Siapkan rapor/transkrip, kartu identitas, dan portofolio atau sertifikat prestasi bagi pelamar beasiswa.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">03</span>
+            <h3>Seleksi &amp; Wawancara</h3>
+            <p>Ikuti tes CBT daring atau penilaian berkas sesuai jalur yang dipilih, dilanjutkan wawancara singkat.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">04</span>
+            <h3>Pengumuman &amp; Daftar Ulang</h3>
+            <p>Hasil diumumkan secara daring dalam 7 hari kerja. Lakukan registrasi ulang untuk mendapatkan NIM resmi.</p>
+          </li>
+        </ol>
+
+        <div class="schedule-wrap reveal">
+          <div class="schedule-head">
+            <h3>Jadwal Gelombang Pendaftaran 2026</h3>
+            <p>Pilih jadwal yang paling sesuai dengan kesiapan berkas dan rencana studimu.</p>
+          </div>
+
+          <div class="schedule-grid">
+            <article class="schedule-card is-open">
+              <div class="schedule-card-top">
+                <span class="schedule-badge is-open">Sedang Dibuka</span>
+                <span class="schedule-jenjang">S1 &amp; D4</span>
+              </div>
+              <h4>Gelombang 1 (Early Bird)</h4>
+              <p class="schedule-desc">Bebas biaya formulir dan prioritas seleksi Beasiswa Talenta Emas.</p>
+              <dl class="schedule-dates">
+                <div>
+                  <dt>Pendaftaran</dt>
+                  <dd>1 Feb &ndash; 30 Apr 2026</dd>
+                </div>
+                <div>
+                  <dt>Ujian / Seleksi</dt>
+                  <dd>9 Mei 2026</dd>
+                </div>
+                <div>
+                  <dt>Pengumuman</dt>
+                  <dd>18 Mei 2026</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="schedule-card">
+              <div class="schedule-card-top">
+                <span class="schedule-badge">Segera Hadir</span>
+                <span class="schedule-jenjang">S1 &amp; D4</span>
+              </div>
+              <h4>Gelombang 2 (Reguler)</h4>
+              <p class="schedule-desc">Terbuka untuk jalur UTBK-SNBT, nilai rapor, dan Computer-Based Test (CBT) daring.</p>
+              <dl class="schedule-dates">
+                <div>
+                  <dt>Pendaftaran</dt>
+                  <dd>1 Mei &ndash; 30 Jun 2026</dd>
+                </div>
+                <div>
+                  <dt>Ujian / Seleksi</dt>
+                  <dd>11 Jul 2026</dd>
+                </div>
+                <div>
+                  <dt>Pengumuman</dt>
+                  <dd>20 Jul 2026</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="schedule-card">
+              <div class="schedule-card-top">
+                <span class="schedule-badge is-open">Sedang Dibuka</span>
+                <span class="schedule-jenjang">Pascasarjana (S2)</span>
+              </div>
+              <h4>Gelombang Pascasarjana</h4>
+              <p class="schedule-desc">Seleksi proposal riset, TPA/TOEFL internal, dan wawancara akademik bersama dekanat.</p>
+              <dl class="schedule-dates">
+                <div>
+                  <dt>Pendaftaran</dt>
+                  <dd>1 Mar &ndash; 15 Jul 2026</dd>
+                </div>
+                <div>
+                  <dt>Wawancara</dt>
+                  <dd>25 Jul 2026</dd>
+                </div>
+                <div>
+                  <dt>Pengumuman</dt>
+                  <dd>3 Agu 2026</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Jalur Seleksi & Program Beasiswa -->
+    <section id="jalur-seleksi" class="section section-muted" aria-labelledby="jalur-title">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header" style="margin-bottom: 0;">
+            <span class="section-eyebrow">Jalur Masuk &amp; Pendanaan</span>
+            <h2 id="jalur-title">Jalur Seleksi &amp; Beasiswa</h2>
+            <p>Beragam skema seleksi dan dukungan beasiswa untuk memastikan talenta terbaik dapat menempuh pendidikan tinggi berkualitas.</p>
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Filter jalur dan beasiswa">
+            <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="semua">Semua</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="jalur">Jalur Seleksi</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="beasiswa">Program Beasiswa</button>
+          </div>
+        </div>
+
+        <div class="pathway-grid" id="pathway-grid">
+          <article class="pathway-card" data-category="jalur">
+            <span class="pathway-tag">Jalur Tanpa Tes • S1 &amp; D4</span>
+            <h3>Jalur Prestasi Akademik (Rapor)</h3>
+            <p>Seleksi menggunakan nilai rapor semester 1&ndash;5 dengan rata-rata minimal 82,0 atau sertifikat prestasi nasional.</p>
+            <ul class="pathway-meta">
+              <li>Bebas ujian tulis CBT</li>
+              <li>Potongan uang pangkal hingga 25%</li>
+            </ul>
+            <a class="btn-link" href="#formulir-pmb">Pilih jalur ini &rarr;</a>
+          </article>
+
+          <article class="pathway-card" data-category="jalur">
+            <span class="pathway-tag">Seleksi Mandiri • S1 &amp; D4</span>
+            <h3>Jalur CBT Daring ILD</h3>
+            <p>Ujian berbasis komputer dari rumah mencakup penalaran logis, literasi digital, dan bahasa Inggris.</p>
+            <ul class="pathway-meta">
+              <li>Hasil keluar dalam 7 hari kerja</li>
+              <li>Tersedia simulasi tryout gratis</li>
+            </ul>
+            <a class="btn-link" href="#formulir-pmb">Pilih jalur ini &rarr;</a>
+          </article>
+
+          <article class="pathway-card" data-category="jalur">
+            <span class="pathway-tag">Skor Nasional • S1 &amp; D4</span>
+            <h3>Jalur Skor UTBK-SNBT</h3>
+            <p>Gunakan sertifikat skor UTBK tahun berjalan atau satu tahun sebelumnya tanpa perlu mengikuti tes ulang.</p>
+            <ul class="pathway-meta">
+              <li>Verifikasi sertifikat instan</li>
+              <li>Prioritas penempatan kelas unggulan</li>
+            </ul>
+            <a class="btn-link" href="#formulir-pmb">Pilih jalur ini &rarr;</a>
+          </article>
+
+          <article class="pathway-card pathway-card--highlight" data-category="beasiswa">
+            <span class="pathway-tag pathway-tag--gold">Beasiswa Unggulan • S1</span>
+            <h3>Beasiswa Talenta Emas</h3>
+            <p>Beasiswa penuh untuk siswa berprestasi di bidang literasi digital, pemrograman, riset, desain, atau kepemimpinan.</p>
+            <ul class="pathway-meta">
+              <li>Pembebasan UKT 50% hingga 100% selama 8 semester</li>
+              <li>Tunjangan riset &amp; pendampingan mentor</li>
+            </ul>
+            <a class="btn-link" href="#formulir-pmb">Daftar Beasiswa Talenta Emas &rarr;</a>
+          </article>
+
+          <article class="pathway-card" data-category="beasiswa">
+            <span class="pathway-tag pathway-tag--gold">Beasiswa Riset • S2</span>
+            <h3>Beasiswa Inovasi Pascasarjana</h3>
+            <p>Dukungan biaya pendidikan bagi pelamar S2 yang mengajukan topik riset selaras dengan pusat studi ILD.</p>
+            <ul class="pathway-meta">
+              <li>Potongan UKT hingga 75% per semester</li>
+              <li>Kesempatan menjadi asisten peneliti</li>
+            </ul>
+            <a class="btn-link" href="#formulir-pmb">Ajukan beasiswa S2 &rarr;</a>
+          </article>
+
+          <article class="pathway-card" data-category="beasiswa">
+            <span class="pathway-tag pathway-tag--gold">Akses Inklusif • S1 &amp; D4</span>
+            <h3>Beasiswa KIP-Kuliah &amp; Mitra Industri</h3>
+            <p>Dukungan biaya pendidikan dan biaya hidup bekerja sama dengan program nasional serta mitra teknologi ILD.</p>
+            <ul class="pathway-meta">
+              <li>Kuota 120 mahasiswa per tahun akademik</li>
+              <li>Jalur magang prioritas di perusahaan mitra</li>
+            </ul>
+            <a class="btn-link" href="#formulir-pmb">Cek syarat &amp; daftar &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Simulasi Biaya Kuliah & Beasiswa -->
+    <section id="biaya-kuliah" class="section" aria-labelledby="biaya-title">
+      <div class="container">
+        <div class="tuition-layout">
+          <div class="tuition-info reveal">
+            <span class="section-eyebrow">Transparansi Biaya</span>
+            <h2 id="biaya-title">Simulasi Biaya Pendidikan &amp; Beasiswa</h2>
+            <p>
+              Rencanakan investasi pendidikanmu sejak awal. Sistem Uang Kuliah Tunggal (UKT) di ILD sudah mencakup biaya praktikum laboratorium, akses perpustakaan digital 24/7, dan lisensi perangkat lunak akademik.
+            </p>
+            <div class="tuition-highlights">
+              <div class="tuition-highlight-item">
+                <strong>0% Bunga Cicilan</strong>
+                <span>Skema pembayaran bertahap hingga 3 kali per semester.</span>
+              </div>
+              <div class="tuition-highlight-item">
+                <strong>Transparan</strong>
+                <span>Tidak ada biaya SKS tambahan di luar paket UKT semester.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tuition-calculator reveal" aria-label="Kalkulator estimasi biaya kuliah">
+            <h3>Hitung Estimasi Biaya Semester 1</h3>
+            <div class="calc-controls">
+              <div class="form-group">
+                <label for="calc-prodi">Pilih Program Studi</label>
+                <select id="calc-prodi">
+                  <option value="literasi">S1 Literasi Digital &amp; Humaniora</option>
+                  <option value="informatika">S1 Teknik Informatika &amp; Kecerdasan Buatan</option>
+                  <option value="sainsdata">S1 Sains Data &amp; Analitika</option>
+                  <option value="dkv">S1 Desain Komunikasi Visual &amp; UI/UX</option>
+                  <option value="bisnis">S1 Manajemen Bisnis Digital</option>
+                  <option value="hukum">S1 Hukum Siber &amp; Etika Teknologi</option>
+                  <option value="vokasi">D4 Teknologi Rekayasa Multimedia</option>
+                  <option value="s2">S2 Magister Inovasi Pendidikan / Keamanan Siber</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="calc-beasiswa">Skema Jalur / Beasiswa</label>
+                <select id="calc-beasiswa">
+                  <option value="0">Reguler (Tanpa Potongan)</option>
+                  <option value="0.25">Jalur Prestasi Rapor (Potongan 25%)</option>
+                  <option value="0.5">Beasiswa Talenta Emas (Potongan 50%)</option>
+                  <option value="0.75">Beasiswa Riset / Mitra (Potongan 75%)</option>
+                  <option value="1">Beasiswa Penuh (100% UKT &amp; Pangkal)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="calc-result" aria-live="polite">
+              <div class="calc-row">
+                <span>Uang Pangkal (1&times; saat masuk)</span>
+                <strong id="out-pangkal">Rp 30.000.000</strong>
+              </div>
+              <div class="calc-row">
+                <span>UKT per Semester</span>
+                <strong id="out-ukt">Rp 12.500.000</strong>
+              </div>
+              <div class="calc-row calc-discount">
+                <span>Estimasi Potongan Beasiswa</span>
+                <strong id="out-diskon">- Rp 0</strong>
+              </div>
+              <div class="calc-total">
+                <span>Total Estimasi Daftar Ulang</span>
+                <strong id="out-total">Rp 42.500.000</strong>
+              </div>
+              <p class="calc-note">*Angka di atas merupakan simulasi resmi Tahun Akademik 2026/2027 dan dapat berbeda sesuai penetapan akhir tim admisi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Persyaratan & Formulir Pendaftaran PMB -->
+    <section id="formulir-pmb" class="section section-muted" aria-labelledby="form-pmb-title">
+      <div class="container">
+        <div class="pmb-form-layout">
+          <div class="requirements-panel reveal">
+            <span class="section-eyebrow">Persyaratan Berkas</span>
+            <h2>Dokumen yang Perlu Disiapkan</h2>
+            <p class="requirements-lead">
+              Pastikan dokumen dipindai dengan jelas dalam format PDF atau JPG sebelum tahap verifikasi berkas.
+            </p>
+
+            <div class="req-block">
+              <h3>Program Sarjana (S1) &amp; Vokasi (D4)</h3>
+              <ul class="req-list">
+                <li>Kartu Identitas (KTP / Kartu Pelajar / KK).</li>
+                <li>Rapor SMA/SMK/MA semester 1&ndash;5 atau ijazah/SKL bagi lulusan tahun sebelumnya.</li>
+                <li>Pas foto formal terbaru latar merah atau biru.</li>
+                <li>Sertifikat prestasi atau portofolio karya (khusus pelamar Beasiswa Talenta Emas &amp; DKV).</li>
+              </ul>
+            </div>
+
+            <div class="req-block">
+              <h3>Program Pascasarjana (S2)</h3>
+              <ul class="req-list">
+                <li>Ijazah dan transkrip nilai S1 terakreditasi (IPK minimal 3,00).</li>
+                <li>Proposal rencana riset singkat (maksimal 1.000 kata).</li>
+                <li>Surat rekomendasi dari akademisi atau pimpinan instansi.</li>
+                <li>Sertifikat kemampuan bahasa Inggris (TOEFL/IELTS atau tes internal).</li>
+              </ul>
+            </div>
+
+            <div class="req-help-box">
+              <strong>Butuh konsultasi langsung?</strong>
+              <p>Tim Admisi ILD siap mendampingi pemilihan prodi melalui layanan konsultasi daring maupun kunjungan Info Day.</p>
+              <a class="btn-link" href="kontak.html">Hubungi Layanan Admisi &rarr;</a>
+            </div>
+          </div>
+
+          <div class="pmb-form-card reveal">
+            <span class="section-eyebrow">Registrasi Portal PMB</span>
+            <h2 id="form-pmb-title">Formulir Pendaftaran Awal &amp; Info Day 2026</h2>
+            <p class="form-desc">
+              Lengkapi data di bawah untuk memperoleh nomor registrasi sementara, jadwal Info Day, serta tautan panduan unggah berkas.
+            </p>
+
+            <form id="pmb-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="pmb-nama">Nama Lengkap <span class="required">*</span></label>
+                  <input type="text" id="pmb-nama" name="nama" placeholder="Sesuai kartu identitas" required>
+                </div>
+                <div class="form-group">
+                  <label for="pmb-email">Email Aktif <span class="required">*</span></label>
+                  <input type="email" id="pmb-email" name="email" placeholder="nama@email.com" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="pmb-wa">Nomor WhatsApp <span class="required">*</span></label>
+                  <input type="tel" id="pmb-wa" name="whatsapp" placeholder="0812-xxxx-xxxx" required>
+                </div>
+                <div class="form-group">
+                  <label for="pmb-asal">Asal Sekolah / Universitas <span class="required">*</span></label>
+                  <input type="text" id="pmb-asal" name="asal" placeholder="Contoh: SMAN 1 Jakarta" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="pmb-prodi">Pilihan Program Studi <span class="required">*</span></label>
+                  <select id="pmb-prodi" name="prodi" required>
+                    <option value="">Pilih program studi</option>
+                    <option value="S1 Literasi Digital & Humaniora">S1 Literasi Digital &amp; Humaniora</option>
+                    <option value="S1 Teknik Informatika & Kecerdasan Buatan">S1 Teknik Informatika &amp; Kecerdasan Buatan</option>
+                    <option value="S1 Sains Data & Analitika">S1 Sains Data &amp; Analitika</option>
+                    <option value="S1 Desain Komunikasi Visual & UI/UX">S1 Desain Komunikasi Visual &amp; UI/UX</option>
+                    <option value="S1 Manajemen Bisnis Digital">S1 Manajemen Bisnis Digital</option>
+                    <option value="S1 Hukum Siber & Etika Teknologi">S1 Hukum Siber &amp; Etika Teknologi</option>
+                    <option value="S1 Jurnalistik & Penyiaran Digital">S1 Jurnalistik &amp; Penyiaran Digital</option>
+                    <option value="D4 Teknologi Rekayasa Multimedia">D4 Teknologi Rekayasa Multimedia</option>
+                    <option value="S2 Magister Inovasi Pendidikan Digital">S2 Magister Inovasi Pendidikan Digital</option>
+                    <option value="S2 Magister Keamanan Siber">S2 Magister Keamanan Siber</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="pmb-jalur">Jalur Pendaftaran <span class="required">*</span></label>
+                  <select id="pmb-jalur" name="jalur" required>
+                    <option value="">Pilih jalur seleksi</option>
+                    <option value="Jalur Prestasi Rapor (Gelombang 1)">Jalur Prestasi Rapor (Gelombang 1)</option>
+                    <option value="Jalur CBT Daring">Jalur CBT Daring</option>
+                    <option value="Jalur Skor UTBK-SNBT">Jalur Skor UTBK-SNBT</option>
+                    <option value="Beasiswa Talenta Emas">Beasiswa Talenta Emas</option>
+                    <option value="Beasiswa Pascasarjana (S2)">Beasiswa Pascasarjana (S2)</option>
+                    <option value="Info Day 2026 (Tur & Konsultasi)">Daftar Info Day 2026 (Tur &amp; Konsultasi)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="pmb-catatan">Catatan Tambahan / Prestasi (Opsional)</label>
+                <textarea id="pmb-catatan" name="catatan" rows="3" placeholder="Tuliskan prestasi unggulan atau pertanyaan seputar beasiswa..."></textarea>
+              </div>
+
+              <label class="checkbox-agree">
+                <input type="checkbox" id="pmb-setuju" required>
+                <span>Saya menyatakan data yang diisi benar dan bersedia dihubungi oleh tim Admisi Institut Literasi Digidaw.</span>
+              </label>
+
+              <button type="submit" class="btn btn-primary btn-submit-pmb">Kirim Prapendaftaran PMB</button>
+
+              <div id="pmb-feedback" class="pmb-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Berita & Agenda Kampus -->
+    <section id="berita-agenda" class="section" aria-labelledby="berita-title">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header" style="margin-bottom: 0;">
+            <span class="section-eyebrow">Berita &amp; Agenda PMB</span>
+            <h2 id="berita-title">Kabar Terbaru Seputar Kampus &amp; Admisi</h2>
+            <p>Ikuti agenda penerimaan mahasiswa baru, pengumuman beasiswa, serta kegiatan akademik unggulan di ILD.</p>
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Filter berita dan agenda">
+            <button class="news-filter-btn is-active" type="button" role="tab" aria-selected="true" data-news="semua">Semua</button>
+            <button class="news-filter-btn" type="button" role="tab" aria-selected="false" data-news="berita">Berita</button>
+            <button class="news-filter-btn" type="button" role="tab" aria-selected="false" data-news="agenda">Agenda</button>
+            <button class="news-filter-btn" type="button" role="tab" aria-selected="false" data-news="beasiswa">Beasiswa</button>
+          </div>
+        </div>
+
+        <div class="news-grid" id="news-grid">
+          <article class="news-card" data-news-type="berita">
+            <div class="news-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80"
+                alt="Peserta menghadiri Simposium Literasi Digital Nasional 2026 di auditorium ILD"
+                loading="lazy"
+              >
+              <span class="news-pill">Berita</span>
+            </div>
+            <div class="news-card-body">
+              <time datetime="2026-03-18">18 Maret 2026</time>
+              <h3>Simposium Literasi Digital Nasional 2026 Resmi Dibuka</h3>
+              <p>Ratusan akademisi, praktisi teknologi, dan mahasiswa berkumpul di Kampus Utama ILD membahas etika kecerdasan buatan dan ketahanan informasi.</p>
+              <button class="btn-link news-detail-toggle" type="button" aria-expanded="false">
+                Baca ringkasan lengkap &rarr;
+              </button>
+              <div class="news-extra" hidden>
+                <p>Simposium berlangsung selama dua hari di Auditorium Utama dan terbuka secara gratis bagi pendaftar PMB Gelombang 1 yang ingin mengenal ekosistem riset ILD lebih dekat.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-news-type="beasiswa">
+            <div class="news-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80"
+                alt="Mahasiswa mempersiapkan berkas pendaftaran Beasiswa Talenta Emas"
+                loading="lazy"
+              >
+              <span class="news-pill news-pill--gold">Beasiswa</span>
+            </div>
+            <div class="news-card-body">
+              <time datetime="2026-02-24">24 Februari 2026</time>
+              <h3>Pendaftaran Beasiswa Talenta Emas Gelombang 1 Dibuka</h3>
+              <p>Program beasiswa unggulan bagi calon mahasiswa berprestasi di bidang sains data, desain kreatif, jurnalistik, maupun organisasi kepemimpinan.</p>
+              <button class="btn-link news-detail-toggle" type="button" aria-expanded="false">
+                Baca ringkasan lengkap &rarr;
+              </button>
+              <div class="news-extra" hidden>
+                <p>Penerima memperoleh pembebasan UKT hingga 100% selama masa studi normal serta akses langsung ke inkubator riset dan program pertukaran mahasiswa internasional.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-news-type="agenda">
+            <div class="news-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80"
+                alt="Sesi Info Day dan tur laboratorium kampus Institut Literasi Digidaw"
+                loading="lazy"
+              >
+              <span class="news-pill">Agenda</span>
+            </div>
+            <div class="news-card-body">
+              <time datetime="2026-05-16">16 Mei 2026 • 09.00 WIB</time>
+              <h3>Info Day 2026: Open House &amp; Konsultasi Jurusan</h3>
+              <p>Kunjungi langsung Smart Classroom, Lab AI, dan Studio Multimedia bersama dosen serta mahasiswa ILD. Tersedia sesi simulasi CBT langsung di tempat.</p>
+              <button class="btn-link news-detail-toggle" type="button" aria-expanded="false">
+                Baca ringkasan lengkap &rarr;
+              </button>
+              <div class="news-extra" hidden>
+                <p>Peserta Info Day berhak memperoleh voucher bebas biaya formulir Gelombang 2 serta sertifikat keikutsertaan workshop literasi digital.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ PMB -->
+    <section id="faq-pmb" class="section section-muted" aria-labelledby="faq-pmb-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Pertanyaan Seputar PMB</span>
+          <h2 id="faq-pmb-title">FAQ Penerimaan Mahasiswa Baru</h2>
+          <p>Jawaban singkat atas hal-hal yang paling sering ditanyakan calon mahasiswa dan orang tua.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Apakah boleh memilih lebih dari satu program studi saat mendaftar?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Ya. Pada tahap verifikasi berkas lanjutan di portal admisi, pendaftar dapat menentukan pilihan program studi utama dan pilihan kedua yang tetap disesuaikan dengan minat akademik.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Bagaimana pelaksanaan ujian CBT Daring bagi peserta di luar Jakarta?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Ujian CBT Daring dapat diikuti sepenuhnya dari rumah menggunakan laptop/PC dengan kamera aktif dan koneksi internet stabil. Tautan ruang ujian dikirimkan H-2 melalui email dan WhatsApp.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Apakah pendaftar Jalur Rapor tetap dapat mengajukan Beasiswa Talenta Emas?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Tentu. Nilai rapor yang memenuhi batas minimum serta portofolio/sertifikat prestasi akan otomatis dinilai dalam seleksi Beasiswa Talenta Emas pada Gelombang 1.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Kapan perkuliahan Tahun Akademik 2026/2027 dimulai?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Kegiatan Pengenalan Kehidupan Kampus bagi Mahasiswa Baru (PKKMB) dijadwalkan berlangsung pada minggu terakhir Agustus 2026, disusul perkuliahan perdana di awal September 2026.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <a class="footer-logo" href="index.html">
+            <img src="assets/beranda/logo-ild.jpg" alt="" width="52" height="52" loading="lazy">
+            <span>Institut Literasi Digidaw</span>
+          </a>
+          <p>Kampus fiktif yang dibuat untuk tugas mata kuliah Literasi Digital. Bukan website resmi institusi mana pun.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="fakultas.html">Fakultas &amp; Prodi</a></li>
+            <li><a href="pmb.html">Info PMB</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Info PMB</h3>
+          <ul>
+            <li><a href="pmb.html#jadwal-pmb">Jadwal Pendaftaran</a></li>
+            <li><a href="pmb.html#jalur-seleksi">Jalur &amp; Beasiswa</a></li>
+            <li><a href="pmb.html#biaya-kuliah">Biaya Kuliah</a></li>
+            <li><a href="pmb.html#formulir-pmb">Formulir Pendaftaran</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Hubungi Kami</h3>
+          <ul>
+            <li>Jl. Literasi Digital No. 45, Indonesia</li>
+            <li><a href="mailto:halo@digidaw.ac.id">halo@digidaw.ac.id</a></li>
+            <li><a href="kontak.html">Formulir Kontak &amp; Peta</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin: 0;">&copy; 2026 Institut Literasi Digidaw. Dibuat untuk tugas mata kuliah Literasi Digital.</p>
+        <p style="margin: 0;">Foto: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button class="back-to-top" type="button" aria-label="Kembali ke atas">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
   <script src="js/script.js"></script>
   <script src="js/pmb.js"></script>
 </body>
