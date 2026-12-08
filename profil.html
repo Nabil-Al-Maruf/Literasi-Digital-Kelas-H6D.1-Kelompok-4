@@ -3,12 +3,448 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Profil Kampus - Web Kampus</title>
+  <title>Profil Kampus — Institut Literasi Digidaw</title>
+  <meta name="description" content="Profil lengkap Institut Literasi Digidaw: sejarah, visi dan misi, pimpinan kampus, pusat riset, prestasi, serta fasilitas unggulan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/profil.css">
 </head>
 <body>
-  <!-- Anggota 2 - Profil Kampus -->
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span class="utility-tagline">Akreditasi Unggul • Kampus Inovasi &amp; Literasi Digital</span>
+      <ul class="utility-links">
+        <li><a href="pmb.html">Portal PMB 2026</a></li>
+        <li><a href="fakultas.html">Perpustakaan Digital</a></li>
+        <li><a href="kontak.html">Layanan Mahasiswa</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Sticky Global Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html">
+        <img src="assets/beranda/logo-ild.jpg" alt="Logo Institut Literasi Digidaw" width="46" height="46">
+        <span class="site-logo-text">
+          <span class="site-logo-title">Institut Literasi Digidaw</span>
+          <span class="site-logo-sub">Unggul • Kritis • Digital</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html" aria-current="page">Profil</a></li>
+          <li><a href="fakultas.html">Fakultas &amp; Prodi</a></li>
+          <li><a href="pmb.html">Info PMB</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+          <li><a class="nav-cta" href="pmb.html">Daftar Sekarang</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- 1. Page Hero -->
+    <section class="page-hero" aria-label="Profil Institut Literasi Digidaw">
+      <div class="page-hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1600&q=80"
+          alt="Gedung utama dan taman kampus Institut Literasi Digidaw"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="container page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Profil Kampus</span>
+        </nav>
+        <span class="hero-badge">Tentang Kami</span>
+        <h1>Membangun Peradaban Melalui Literasi &amp; Teknologi</h1>
+        <p>
+          Institut Literasi Digidaw (ILD) hadir sebagai pusat unggulan pendidikan tinggi yang memadukan ketajaman berpikir kritis, etika keilmuan, dan inovasi sistem informasi digital.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. Sejarah & Jati Diri -->
+    <section class="section" aria-labelledby="sejarah-title">
+      <div class="container">
+        <div class="profil-intro-grid">
+          <div class="profil-intro-copy">
+            <span class="section-eyebrow">Sejarah &amp; Jati Diri</span>
+            <h2 id="sejarah-title">Perjalanan Menuju Kampus Berdampak</h2>
+            <p>
+              Berdiri pada tahun 2012, Institut Literasi Digidaw berawal dari sebuah pusat kajian literasi media dan teknologi informasi. Seiring pesatnya transformasi digital, ILD berkembang menjadi institut pendidikan tinggi terakreditasi Unggul yang melahirkan talenta digital berintegritas.
+            </p>
+            <p>
+              Dengan pendekatan pembelajaran berbasis riset dan kolaborasi industri, kami membekali mahasiswa agar tidak hanya cakap secara teknis, tetapi juga mampu menjadi pemimpin yang beretika di tengah masyarakat global.
+            </p>
+
+            <div class="profil-stats-row">
+              <div class="stat-box">
+                <strong class="stat-num" data-count="12500">12.500+</strong>
+                <span>Mahasiswa Aktif</span>
+              </div>
+              <div class="stat-box">
+                <strong class="stat-num" data-count="94">94%</strong>
+                <span>Lulusan Terserap Kerja</span>
+              </div>
+              <div class="stat-box">
+                <strong class="stat-num" data-count="48">48+</strong>
+                <span>Mitra Riset Global</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="profil-intro-media">
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80"
+              alt="Mahasiswa berkolaborasi di ruang diskusi Institut Literasi Digidaw"
+              loading="lazy"
+            >
+            <div class="media-caption-card">
+              <span class="caption-badge">Sejak 2012</span>
+              <p>Terus berinovasi dalam ekosistem pembelajaran digital dan riset terapan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Visi, Misi & Nilai Inti -->
+    <section class="section section-muted" aria-labelledby="visi-misi-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Arah &amp; Landasan</span>
+          <h2 id="visi-misi-title">Visi, Misi &amp; Nilai Inti</h2>
+          <p>Pedoman utama kami dalam menyelenggarakan tridarma perguruan tinggi yang berkualitas.</p>
+        </div>
+
+        <div class="visi-misi-grid">
+          <article class="visi-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Visi ILD 2030</h3>
+            <p class="visi-quote">
+              &ldquo;Menjadi institut unggulan bertaraf internasional dalam pengembangan literasi digital, sistem informasi, dan inovasi sosial yang beretika pada tahun 2030.&rdquo;
+            </p>
+          </article>
+
+          <article class="misi-card">
+            <h3>Misi Strategis</h3>
+            <ul class="misi-list">
+              <li>Menyelenggarakan pendidikan tinggi berbasis teknologi mutakhir dan pemikiran kritis.</li>
+              <li>Mengembangkan riset terapan di bidang literasi digital, kecerdasan buatan, dan tata kelola informasi.</li>
+              <li>Membangun jejaring kemitraan strategis dengan industri, pemerintah, dan komunitas global.</li>
+              <li>Menerapkan tata kelola kampus hijau digital yang transparan, inklusif, dan akuntabel.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="nilai-grid">
+          <article class="nilai-item">
+            <span class="nilai-num">01</span>
+            <h4>Integritas</h4>
+            <p>Menjunjung tinggi kejujuran akademik, etika profesi, dan tanggung jawab sosial.</p>
+          </article>
+          <article class="nilai-item">
+            <span class="nilai-num">02</span>
+            <h4>Kritis</h4>
+            <p>Mendorong daya nalar analitis dan kepekaan terhadap isu literasi serta informasi.</p>
+          </article>
+          <article class="nilai-item">
+            <span class="nilai-num">03</span>
+            <h4>Inovatif</h4>
+            <p>Adaptif terhadap perkembangan teknologi dan berani menciptakan solusi baru.</p>
+          </article>
+          <article class="nilai-item">
+            <span class="nilai-num">04</span>
+            <h4>Kolaboratif</h4>
+            <p>Terbuka bekerja sama lintas disiplin demi dampak nyata bagi masyarakat.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Pimpinan Kampus -->
+    <section class="section" aria-labelledby="pimpinan-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Kepemimpinan</span>
+          <h2 id="pimpinan-title">Pimpinan Institut</h2>
+          <p>Jajaran pimpinan yang mengarahkan kebijakan akademik, riset, dan kemahasiswaan.</p>
+        </div>
+
+        <div class="pimpinan-grid">
+          <article class="pimpinan-card">
+            <div class="pimpinan-photo">
+              <img
+                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80"
+                alt="Prof. Dr. Hendra Wijaya, M.Kom."
+                loading="lazy"
+              >
+            </div>
+            <div class="pimpinan-body">
+              <span class="pimpinan-role">Rektor</span>
+              <h3>Prof. Dr. Hendra Wijaya, M.Kom.</h3>
+              <p>Pakar Sistem Informasi &amp; Tata Kelola Digital dengan pengalaman 20 tahun di pendidikan tinggi.</p>
+            </div>
+          </article>
+
+          <article class="pimpinan-card">
+            <div class="pimpinan-photo">
+              <img
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80"
+                alt="Dr. Ratna Sari Dewi, M.Si."
+                loading="lazy"
+              >
+            </div>
+            <div class="pimpinan-body">
+              <span class="pimpinan-role">Wakil Rektor I (Akademik)</span>
+              <h3>Dr. Ratna Sari Dewi, M.Si.</h3>
+              <p>Memimpin pengembangan kurikulum berbasis literasi digital dan penjaminan mutu akademik.</p>
+            </div>
+          </article>
+
+          <article class="pimpinan-card">
+            <div class="pimpinan-photo">
+              <img
+                src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80"
+                alt="Dr. Bagus Pratama, M.T."
+                loading="lazy"
+              >
+            </div>
+            <div class="pimpinan-body">
+              <span class="pimpinan-role">Wakil Rektor II (Riset &amp; Inovasi)</span>
+              <h3>Dr. Bagus Pratama, M.T.</h3>
+              <p>Mengelola pusat riset unggulan, hilirisasi inovasi, serta kemitraan industri nasional dan global.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Eksplorasi Kampus: Prestasi, Riset & Fasilitas (Interactive Tabs) -->
+    <section class="section section-muted" aria-labelledby="eksplorasi-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Keunggulan Kampus</span>
+          <h2 id="eksplorasi-title">Prestasi, Riset &amp; Fasilitas</h2>
+          <p>Telusuri capaian institusi, pusat riset unggulan, dan fasilitas modern penunjang mahasiswa.</p>
+        </div>
+
+        <div class="profil-tabs" role="tablist" aria-label="Kategori keunggulan kampus">
+          <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-tab="prestasi">Prestasi Kampus</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="riset">Pusat Riset</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="fasilitas">Fasilitas Modern</button>
+        </div>
+
+        <div class="tab-panels">
+          <!-- Panel Prestasi -->
+          <div class="tab-panel is-active" id="panel-prestasi" role="tabpanel">
+            <div class="info-cards-grid">
+              <article class="info-card">
+                <span class="info-tag">Nasional • 2025</span>
+                <h3>Akreditasi Institusi Unggul</h3>
+                <p>Meraih peringkat Akreditasi Unggul dari BAN-PT sebagai pengakuan atas mutu tata kelola dan lulusan.</p>
+              </article>
+              <article class="info-card">
+                <span class="info-tag">Inovasi • 2025</span>
+                <h3>Juara 1 Kompetisi Literasi Digital</h3>
+                <p>Tim mahasiswa Sistem Informasi menjuarai ajang inovasi keamanan informasi tingkat nasional.</p>
+              </article>
+              <article class="info-card">
+                <span class="info-tag">Lingkungan • 2024</span>
+                <h3>Anugerah Kampus Hijau Digital</h3>
+                <p>Penghargaan atas penerapan sistem administrasi tanpa kertas dan efisiensi energi kampus.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel Riset -->
+          <div class="tab-panel" id="panel-riset" role="tabpanel" hidden>
+            <div class="info-cards-grid">
+              <article class="info-card">
+                <span class="info-tag">Pusat Studi</span>
+                <h3>Lab Literasi Media &amp; Disinformasi</h3>
+                <p>Mengkaji ekosistem informasi digital, verifikasi fakta, dan ketahanan masyarakat terhadap hoaks.</p>
+              </article>
+              <article class="info-card">
+                <span class="info-tag">Pusat Studi</span>
+                <h3>Pusat Kecerdasan Buatan Terapan</h3>
+                <p>Mengembangkan model AI yang etis dan inklusif untuk sektor pendidikan dan layanan publik.</p>
+              </article>
+              <article class="info-card">
+                <span class="info-tag">Pusat Studi</span>
+                <h3>Inkubator Startup &amp; Inovasi</h3>
+                <p>Mendampingi mahasiswa dan dosen mengubah hasil riset menjadi produk digital berdampak.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel Fasilitas -->
+          <div class="tab-panel" id="panel-fasilitas" role="tabpanel" hidden>
+            <div class="info-cards-grid">
+              <article class="info-card">
+                <span class="info-tag">Akademik</span>
+                <h3>Perpustakaan Digital 24/7</h3>
+                <p>Akses penuh ke ribuan jurnal internasional, repositori riset, dan ruang baca kolaboratif.</p>
+              </article>
+              <article class="info-card">
+                <span class="info-tag">Teknologi</span>
+                <h3>Smart Classroom &amp; Lab Komputer</h3>
+                <p>Dilengkapi perangkat keras mutakhir, jaringan berkecepatan tinggi, dan studio produksi multimedia.</p>
+              </article>
+              <article class="info-card">
+                <span class="info-tag">Kemahasiswaan</span>
+                <h3>Student Center &amp; Co-Working Space</h3>
+                <p>Ruang terbuka hijau dan area diskusi nyaman untuk aktivitas organisasi mahasiswa.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Commitment Banner -->
+  <section class="commitment-banner" aria-label="Komitmen Institut Literasi Digidaw">
+    <div class="container commitment-inner">
+      <div class="commitment-copy">
+        <p>
+          Institut Literasi Digidaw berkomitmen menjaga integritas keilmuan, kebebasan berpikir kritis, dan pemanfaatan teknologi yang berdampak bagi kemajuan bangsa dan masyarakat dunia.
+        </p>
+        <a class="commitment-link" href="fakultas.html">Jelajahi Fakultas &amp; Program Studi &rarr;</a>
+      </div>
+      <div class="commitment-brand">
+        <img src="assets/beranda/logo-ild.jpg" alt="Lambang Institut Literasi Digidaw" width="72" height="72" loading="lazy">
+        <div class="commitment-brand-name">
+          Institut Literasi Digidaw
+          <span>Berilmu • Beretika • Mendunia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Tentang ILD</h3>
+          <ul>
+            <li><a href="profil.html">Profil &amp; Sejarah</a></li>
+            <li><a href="profil.html">Visi &amp; Misi</a></li>
+            <li><a href="fakultas.html">Fakultas &amp; Prodi</a></li>
+            <li><a href="profil.html">Prestasi Kampus</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Akademik &amp; PMB</h3>
+          <ul>
+            <li><a href="pmb.html">Penerimaan Mahasiswa Baru</a></li>
+            <li><a href="pmb.html">Jalur Beasiswa</a></li>
+            <li><a href="fakultas.html">Kalender Akademik</a></li>
+            <li><a href="fakultas.html">Perpustakaan Digital</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Kehidupan Kampus</h3>
+          <ul>
+            <li><a href="profil.html">Organisasi Mahasiswa</a></li>
+            <li><a href="pmb.html">Berita &amp; Agenda</a></li>
+            <li><a href="profil.html">Pusat Riset &amp; Inovasi</a></li>
+            <li><a href="kontak.html">Layanan Konseling</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Hubungi Kami</h3>
+          <ul>
+            <li><a href="kontak.html">Jl. Literasi Digital No. 45, Indonesia</a></li>
+            <li><a href="mailto:halo@digidaw.ac.id">halo@digidaw.ac.id</a></li>
+            <li><a href="tel:+62215550123">(021) 555-0123</a></li>
+            <li><a href="kontak.html">Peta &amp; Jam Layanan</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-meta">
+        <div class="footer-socials" aria-label="Media sosial Institut Literasi Digidaw">
+          <a class="social-link" href="kontak.html" aria-label="Instagram Institut Literasi Digidaw">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a class="social-link" href="kontak.html" aria-label="YouTube Institut Literasi Digidaw">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+          </a>
+          <a class="social-link" href="kontak.html" aria-label="LinkedIn Institut Literasi Digidaw">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
+
+        <div class="footer-badges">
+          <span class="footer-badge">Terakreditasi Unggul</span>
+          <span class="footer-badge">ISO 21001 Pendidikan</span>
+          <span class="footer-badge">Kampus Hijau Digital</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin: 0;">&copy; 2026 Institut Literasi Digidaw. Seluruh hak cipta dilindungi.</p>
+        <div class="footer-legal">
+          <a href="profil.html">Kebijakan Privasi</a>
+          <a href="profil.html">Aksesibilitas</a>
+          <a href="kontak.html">Peta Situs</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button class="back-to-top" type="button" aria-label="Kembali ke atas">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
   <script src="js/script.js"></script>
   <script src="js/profil.js"></script>
 </body>

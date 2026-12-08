@@ -3,12 +3,377 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kontak - Web Kampus</title>
+  <title>Kontak &amp; Layanan — Institut Literasi Digidaw</title>
+  <meta name="description" content="Hubungi Institut Literasi Digidaw: alamat kampus, peta lokasi, jam layanan, formulir pesan, dan pertanyaan yang sering diajukan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/kontak.css">
 </head>
 <body>
-  <!-- Anggota 5 - Kontak -->
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span class="utility-tagline">Akreditasi Unggul • Kampus Inovasi &amp; Literasi Digital</span>
+      <ul class="utility-links">
+        <li><a href="pmb.html">Portal PMB 2026</a></li>
+        <li><a href="fakultas.html">Perpustakaan Digital</a></li>
+        <li><a href="kontak.html">Layanan Mahasiswa</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Sticky Global Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html">
+        <img src="assets/beranda/logo-ild.jpg" alt="Logo Institut Literasi Digidaw" width="46" height="46">
+        <span class="site-logo-text">
+          <span class="site-logo-title">Institut Literasi Digidaw</span>
+          <span class="site-logo-sub">Unggul • Kritis • Digital</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="fakultas.html">Fakultas &amp; Prodi</a></li>
+          <li><a href="pmb.html">Info PMB</a></li>
+          <li><a href="kontak.html" aria-current="page">Kontak</a></li>
+          <li><a class="nav-cta" href="pmb.html">Daftar Sekarang</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- 1. Page Hero -->
+    <section class="page-hero" aria-label="Kontak Institut Literasi Digidaw">
+      <div class="page-hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80"
+          alt="Pusat layanan informasi dan administrasi Institut Literasi Digidaw"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="container page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Kontak</span>
+        </nav>
+        <span class="hero-badge">Layanan &amp; Informasi</span>
+        <h1>Hubungi Institut Literasi Digidaw</h1>
+        <p>
+          Tim layanan informasi kami siap membantu pertanyaan seputar penerimaan mahasiswa baru, kerja sama akademik, kunjungan kampus, dan layanan kemahasiswaan.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. Kartu Info Kontak Cepat -->
+    <section class="section" aria-labelledby="info-kontak-title">
+      <div class="container">
+        <h2 id="info-kontak-title" class="sr-only">Informasi Kontak Resmi</h2>
+        <div class="contact-cards-grid">
+          <article class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Alamat Kampus</h3>
+            <p>Jl. Literasi Digital No. 45, Kec. Inovasi, Kota Jakarta Selatan 12950</p>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <h3>Email Resmi</h3>
+            <p><a href="mailto:halo@digidaw.ac.id">halo@digidaw.ac.id</a><br><a href="mailto:pmb@digidaw.ac.id">pmb@digidaw.ac.id</a></p>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <h3>Telepon &amp; WhatsApp</h3>
+            <p><a href="tel:+62215550123">(021) 555-0123</a><br>WA Layanan: +62 811-2233-4455</p>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3>Jam Layanan</h3>
+            <p>Senin &ndash; Jumat: 08.00 &ndash; 16.30 WIB<br>Sabtu: 09.00 &ndash; 13.00 WIB</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Form Pesan & Peta Lokasi -->
+    <section class="section section-muted" aria-labelledby="form-kontak-title">
+      <div class="container">
+        <div class="contact-main-grid">
+          <!-- Form -->
+          <div class="contact-form-card">
+            <span class="section-eyebrow">Kirim Pesan</span>
+            <h2 id="form-kontak-title">Formulir Layanan Informasi</h2>
+            <p class="form-desc">Isi formulir di bawah ini, tim kami akan merespons maksimal dalam 1&times;24 jam kerja.</p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nama">Nama Lengkap <span class="required">*</span></label>
+                  <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                </div>
+                <div class="form-group">
+                  <label for="email">Alamat Email <span class="required">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="telepon">Nomor Telepon / WhatsApp</label>
+                  <input type="tel" id="telepon" name="telepon" placeholder="0812-xxxx-xxxx">
+                </div>
+                <div class="form-group">
+                  <label for="topik">Topik Pertanyaan <span class="required">*</span></label>
+                  <select id="topik" name="topik" required>
+                    <option value="">Pilih topik layanan</option>
+                    <option value="pmb">Penerimaan Mahasiswa Baru (PMB)</option>
+                    <option value="akademik">Informasi Akademik &amp; Prodi</option>
+                    <option value="kerjasama">Kerja Sama &amp; Kemitraan Riset</option>
+                    <option value="konseling">Layanan Konseling Mahasiswa</option>
+                    <option value="lainnya">Lainnya</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="pesan">Pesan Anda <span class="required">*</span></label>
+                <textarea id="pesan" name="pesan" rows="5" placeholder="Tuliskan pertanyaan atau kebutuhan Anda secara jelas..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-submit">Kirim Pesan Sekarang</button>
+              <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+
+          <!-- Peta & Unit Layanan -->
+          <aside class="contact-side">
+            <div class="map-card">
+              <div class="map-frame">
+                <iframe
+                  title="Peta Lokasi Kampus Institut Literasi Digidaw"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=106.8166%2C-6.2297%2C106.8366%2C-6.2097&amp;layer=mapnik"
+                  loading="lazy"
+                ></iframe>
+              </div>
+              <div class="map-card-body">
+                <h3>Lokasi Kampus Utama</h3>
+                <p>Terletak di kawasan strategis Jakarta Selatan dengan akses mudah menuju transportasi publik (MRT &amp; TransJakarta).</p>
+              </div>
+            </div>
+
+            <div class="unit-card">
+              <h3>Unit Layanan Khusus</h3>
+              <ul>
+                <li><strong>Pusat Admisi &amp; Beasiswa:</strong> Gedung Rektorat Lt. 1</li>
+                <li><strong>Layanan Konseling Mahasiswa:</strong> Student Center Lt. 2</li>
+                <li><strong>Humas &amp; Kerja Sama:</strong> Gedung Inovasi Lt. 3</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FAQ Layanan -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Pertanyaan Umum</span>
+          <h2 id="faq-title">FAQ Layanan Kampus</h2>
+          <p>Jawaban cepat untuk pertanyaan yang paling sering diajukan oleh calon mahasiswa dan mitra.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Bagaimana cara mengajukan kunjungan studi atau tur kampus?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Sekolah atau instansi dapat mengisi formulir di atas dengan memilih topik &ldquo;Kerja Sama &amp; Kemitraan Riset&rdquo; minimal 7 hari kerja sebelum tanggal kunjungan yang diinginkan.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Apakah layanan konsultasi PMB tersedia secara daring?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Ya, tim admisi kami melayani konsultasi daring melalui WhatsApp resmi maupun sesi Zoom terjadwal setiap Senin hingga Sabtu pada jam layanan.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Bagaimana mahasiswa mengakses layanan konseling akademik atau psikologis?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Mahasiswa aktif dapat membuat janji temu secara rahasia melalui formulir ini atau datang langsung ke Student Center Lt. 2 pada jam operasional.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Commitment Banner -->
+  <section class="commitment-banner" aria-label="Komitmen Institut Literasi Digidaw">
+    <div class="container commitment-inner">
+      <div class="commitment-copy">
+        <p>
+          Institut Literasi Digidaw berkomitmen menjaga integritas keilmuan, kebebasan berpikir kritis, dan pemanfaatan teknologi yang berdampak bagi kemajuan bangsa dan masyarakat dunia.
+        </p>
+        <a class="commitment-link" href="profil.html">Pelajari nilai dan komitmen kami &rarr;</a>
+      </div>
+      <div class="commitment-brand">
+        <img src="assets/beranda/logo-ild.jpg" alt="Lambang Institut Literasi Digidaw" width="72" height="72" loading="lazy">
+        <div class="commitment-brand-name">
+          Institut Literasi Digidaw
+          <span>Berilmu • Beretika • Mendunia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Tentang ILD</h3>
+          <ul>
+            <li><a href="profil.html">Profil &amp; Sejarah</a></li>
+            <li><a href="profil.html">Visi &amp; Misi</a></li>
+            <li><a href="fakultas.html">Fakultas &amp; Prodi</a></li>
+            <li><a href="profil.html">Prestasi Kampus</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Akademik &amp; PMB</h3>
+          <ul>
+            <li><a href="pmb.html">Penerimaan Mahasiswa Baru</a></li>
+            <li><a href="pmb.html">Jalur Beasiswa</a></li>
+            <li><a href="fakultas.html">Kalender Akademik</a></li>
+            <li><a href="fakultas.html">Perpustakaan Digital</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Kehidupan Kampus</h3>
+          <ul>
+            <li><a href="profil.html">Organisasi Mahasiswa</a></li>
+            <li><a href="pmb.html">Berita &amp; Agenda</a></li>
+            <li><a href="profil.html">Pusat Riset &amp; Inovasi</a></li>
+            <li><a href="kontak.html">Layanan Konseling</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Hubungi Kami</h3>
+          <ul>
+            <li><a href="kontak.html">Jl. Literasi Digital No. 45, Indonesia</a></li>
+            <li><a href="mailto:halo@digidaw.ac.id">halo@digidaw.ac.id</a></li>
+            <li><a href="tel:+62215550123">(021) 555-0123</a></li>
+            <li><a href="kontak.html">Peta &amp; Jam Layanan</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-meta">
+        <div class="footer-socials" aria-label="Media sosial Institut Literasi Digidaw">
+          <a class="social-link" href="kontak.html" aria-label="Instagram Institut Literasi Digidaw">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a class="social-link" href="kontak.html" aria-label="YouTube Institut Literasi Digidaw">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+          </a>
+          <a class="social-link" href="kontak.html" aria-label="LinkedIn Institut Literasi Digidaw">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
+
+        <div class="footer-badges">
+          <span class="footer-badge">Terakreditasi Unggul</span>
+          <span class="footer-badge">ISO 21001 Pendidikan</span>
+          <span class="footer-badge">Kampus Hijau Digital</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin: 0;">&copy; 2026 Institut Literasi Digidaw. Seluruh hak cipta dilindungi.</p>
+        <div class="footer-legal">
+          <a href="profil.html">Kebijakan Privasi</a>
+          <a href="profil.html">Aksesibilitas</a>
+          <a href="kontak.html">Peta Situs</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button class="back-to-top" type="button" aria-label="Kembali ke atas">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
   <script src="js/script.js"></script>
   <script src="js/kontak.js"></script>
 </body>
