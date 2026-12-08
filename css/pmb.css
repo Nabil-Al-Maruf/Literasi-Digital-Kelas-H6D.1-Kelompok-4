@@ -1,1 +1,983 @@
-/* CSS khusus Anggota 4 - Info PMB / Berita (opsional) */
+/* ==========================================================================
+   Halaman Info PMB & Berita Kampus — Institut Literasi Digidaw
+   ========================================================================== */
+
+/* Top Scroll Progress Bar */
+.scroll-progress {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 1200;
+  block-size: 3px;
+  background: linear-gradient(90deg, var(--maroon), var(--gold), var(--maroon-light));
+  transform-origin: left center;
+  transform: scaleX(0);
+  pointer-events: none;
+}
+
+/* Page Hero */
+.page-hero {
+  position: relative;
+  min-height: clamp(22rem, 42vw, 31rem);
+  display: grid;
+  align-items: center;
+  padding-block: clamp(3.5rem, 6vw, 5.25rem);
+  background-color: var(--maroon-dark);
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.page-hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.page-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.28;
+}
+
+.page-hero-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(112deg, rgb(92 0 0 / 0.94) 0%, rgb(128 0 0 / 0.74) 55%, rgb(26 26 29 / 0.65) 100%);
+}
+
+.page-hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+  gap: clamp(1.75rem, 4vw, 3rem);
+  align-items: center;
+}
+
+.page-hero-content {
+  max-width: 44rem;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: rgb(255 255 255 / 0.82);
+  margin-bottom: 1rem;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.breadcrumb a:hover {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background-color: rgb(229 197 122 / 0.18);
+  border: 1px solid rgb(229 197 122 / 0.45);
+  color: var(--gold);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.page-hero-content h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.05rem);
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.page-hero-content p {
+  font-size: clamp(1rem, 1.2vw, 1.125rem);
+  color: rgb(255 255 255 / 0.92);
+  margin-bottom: 1.65rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.btn-outline-light {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: rgb(255 255 255 / 0.55);
+}
+
+.btn-outline-light:hover {
+  background-color: rgb(255 255 255 / 0.12);
+  border-color: #ffffff;
+}
+
+/* Hero Status Card */
+.hero-status-card {
+  background: rgb(255 255 255 / 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgb(229 197 122 / 0.38);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.35rem, 2.5vw, 1.85rem);
+  box-shadow: var(--shadow-lg);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background-color: rgb(229 197 122 / 0.2);
+  color: var(--gold);
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 0.85rem;
+}
+
+.status-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: #4ade80;
+  box-shadow: 0 0 0 4px rgb(74 222 128 / 0.22);
+}
+
+.hero-status-card h2 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.hero-status-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.15rem;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.hero-status-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid rgb(255 255 255 / 0.16);
+  font-size: 0.92rem;
+}
+
+.hero-status-list span {
+  color: rgb(255 255 255 / 0.8);
+}
+
+.hero-status-list strong {
+  color: var(--gold);
+}
+
+.hero-status-link {
+  color: #ffffff;
+}
+
+.hero-status-link:hover {
+  color: var(--gold);
+}
+
+/* Shared Section Utilities */
+.section {
+  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+}
+
+.section-muted {
+  background-color: var(--surface-muted);
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--maroon);
+  margin-bottom: 0.5rem;
+}
+
+.section-header {
+  max-width: 42rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.section-header h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  line-height: 1.2;
+  color: var(--ink);
+  margin-bottom: 0.65rem;
+}
+
+.section-header p {
+  color: var(--ink-muted);
+  margin-bottom: 0;
+}
+
+.section-header-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: clamp(2rem, 4vw, 2.75rem);
+}
+
+/* Alur Pendaftaran */
+.steps-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 clamp(2.5rem, 5vw, 3.75rem);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1.25rem;
+}
+
+.step-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-md);
+  background-color: var(--maroon-tint);
+  color: var(--maroon);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+}
+
+.step-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--ink);
+  margin-bottom: 0.45rem;
+}
+
+.step-card p {
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+/* Jadwal Gelombang */
+.schedule-head {
+  margin-bottom: 1.5rem;
+}
+
+.schedule-head h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+  color: var(--ink);
+  margin-bottom: 0.35rem;
+}
+
+.schedule-head p {
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.5rem;
+}
+
+.schedule-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.6rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.schedule-card.is-open {
+  border-top-color: var(--maroon);
+}
+
+.schedule-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.schedule-badge {
+  display: inline-block;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  background-color: var(--slate-tint);
+  color: var(--ink-muted);
+}
+
+.schedule-badge.is-open {
+  background-color: var(--maroon-tint);
+  color: var(--maroon);
+}
+
+.schedule-jenjang {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+
+.schedule-card h4 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--ink);
+  margin-bottom: 0.45rem;
+}
+
+.schedule-desc {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  margin-bottom: 1.25rem;
+}
+
+.schedule-dates {
+  margin: 0;
+  display: grid;
+  gap: 0.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.schedule-dates > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.88rem;
+}
+
+.schedule-dates dt {
+  color: var(--ink-muted);
+}
+
+.schedule-dates dd {
+  margin: 0;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Filter Pills (Jalur & Berita) */
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.filter-btn,
+.news-filter-btn {
+  padding: 0.6rem 1.25rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--ink-muted);
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.filter-btn:hover,
+.news-filter-btn:hover {
+  border-color: var(--maroon);
+  color: var(--maroon);
+}
+
+.filter-btn.is-active,
+.news-filter-btn.is-active {
+  background-color: var(--maroon);
+  border-color: var(--maroon);
+  color: #ffffff;
+}
+
+/* Jalur Seleksi & Beasiswa Cards */
+.pathway-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1.5rem;
+}
+
+.pathway-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.65rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pathway-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.pathway-card--highlight {
+  background: linear-gradient(155deg, #fffdf7 0%, var(--gold-tint) 100%);
+  border-color: var(--gold);
+}
+
+.pathway-card[hidden] {
+  display: none;
+}
+
+.pathway-tag {
+  align-self: flex-start;
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--maroon-tint);
+  color: var(--maroon);
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 0.85rem;
+}
+
+.pathway-tag--gold {
+  background-color: rgb(184 146 58 / 0.16);
+  color: var(--gold-dark);
+}
+
+.pathway-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--ink);
+  margin-bottom: 0.55rem;
+}
+
+.pathway-card p {
+  font-size: 0.93rem;
+  color: var(--ink-muted);
+  margin-bottom: 1rem;
+}
+
+.pathway-meta {
+  padding-left: 1.15rem;
+  margin: 0 0 1.25rem;
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.88rem;
+  color: var(--ink);
+}
+
+.pathway-meta li::marker {
+  color: var(--maroon);
+}
+
+.pathway-card .btn-link {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* Simulasi Biaya Kuliah */
+.tuition-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: clamp(1.75rem, 4vw, 3rem);
+  align-items: center;
+}
+
+.tuition-info h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  line-height: 1.2;
+  margin-bottom: 0.85rem;
+}
+
+.tuition-info p {
+  color: var(--ink-muted);
+  margin-bottom: 1.5rem;
+}
+
+.tuition-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.tuition-highlight-item {
+  padding: 1.15rem;
+  border-radius: var(--radius-md);
+  background-color: var(--surface-muted);
+  border-left: 4px solid var(--maroon);
+}
+
+.tuition-highlight-item strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  color: var(--maroon);
+  margin-bottom: 0.25rem;
+}
+
+.tuition-highlight-item span {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.tuition-calculator {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  box-shadow: var(--shadow-md);
+}
+
+.tuition-calculator h3 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  margin-bottom: 1.25rem;
+  color: var(--ink);
+}
+
+.calc-controls {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.35rem;
+}
+
+.calc-result {
+  background-color: var(--maroon-tint);
+  border: 1px solid rgb(128 0 0 / 0.16);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+}
+
+.calc-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.93rem;
+  color: var(--ink-muted);
+  padding-block: 0.4rem;
+}
+
+.calc-row strong {
+  color: var(--ink);
+}
+
+.calc-discount strong {
+  color: #067647;
+}
+
+.calc-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-top: 0.65rem;
+  padding-top: 0.85rem;
+  border-top: 1px dashed rgb(128 0 0 / 0.3);
+}
+
+.calc-total span {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.calc-total strong {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  color: var(--maroon);
+}
+
+.calc-note {
+  margin: 0.75rem 0 0;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+/* Persyaratan & Form PMB */
+.pmb-form-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.35fr);
+  gap: clamp(1.75rem, 3.5vw, 2.75rem);
+  align-items: start;
+}
+
+.requirements-panel h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+  line-height: 1.2;
+  margin-bottom: 0.65rem;
+}
+
+.requirements-lead {
+  color: var(--ink-muted);
+  margin-bottom: 1.5rem;
+}
+
+.req-block {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+  margin-bottom: 1.15rem;
+}
+
+.req-block h3 {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  color: var(--maroon);
+  margin-bottom: 0.65rem;
+}
+
+.req-list {
+  padding-left: 1.2rem;
+  margin: 0;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
+.req-list li::marker {
+  color: var(--gold-dark);
+}
+
+.req-help-box {
+  background: linear-gradient(145deg, var(--gold-tint) 0%, #fffdf8 100%);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+}
+
+.req-help-box strong {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.req-help-box p {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.65rem;
+}
+
+.pmb-form-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  box-shadow: var(--shadow-sm);
+}
+
+.pmb-form-card h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  margin-bottom: 0.5rem;
+}
+
+.form-desc {
+  color: var(--ink-muted);
+  margin-bottom: 1.6rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1.1rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: var(--ink);
+}
+
+.required {
+  color: var(--maroon);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--surface);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--maroon);
+  box-shadow: 0 0 0 3px rgb(128 0 0 / 0.12);
+}
+
+.checkbox-agree {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  margin-bottom: 1.35rem;
+  cursor: pointer;
+}
+
+.checkbox-agree input {
+  margin-top: 0.22rem;
+  accent-color: var(--maroon);
+}
+
+.btn-submit-pmb {
+  width: 100%;
+  justify-content: center;
+}
+
+.pmb-feedback {
+  margin-top: 1.15rem;
+  padding: 1rem 1.15rem;
+  border-radius: var(--radius-md);
+  font-size: 0.93rem;
+}
+
+.pmb-feedback.is-success {
+  background-color: #ecfdf3;
+  border: 1px solid #a6f4c5;
+  color: #067647;
+}
+
+.pmb-feedback.is-error {
+  background-color: var(--maroon-tint);
+  border: 1px solid #f5c2c2;
+  color: var(--maroon-dark);
+}
+
+.pmb-reg-code {
+  display: inline-block;
+  margin-block: 0.35rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-sm);
+  background-color: #ffffff;
+  border: 1px solid #a6f4c5;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-weight: 700;
+  color: #065f46;
+}
+
+/* Berita & Agenda */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1.5rem;
+}
+
+.news-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.news-card[hidden] {
+  display: none;
+}
+
+.news-card-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.news-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.news-card:hover .news-card-media img {
+  transform: scale(1.04);
+}
+
+.news-pill {
+  position: absolute;
+  inset-block-start: 0.85rem;
+  inset-inline-start: 0.85rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background-color: var(--maroon);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.news-pill--gold {
+  background-color: var(--gold);
+  color: var(--maroon-dark);
+}
+
+.news-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.4rem;
+}
+
+.news-card-body time {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+  margin-bottom: 0.4rem;
+}
+
+.news-card-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  line-height: 1.3;
+  color: var(--ink);
+  margin-bottom: 0.55rem;
+}
+
+.news-card-body p {
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+  margin-bottom: 1rem;
+}
+
+.news-detail-toggle {
+  align-self: flex-start;
+  margin-top: auto;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.news-extra {
+  margin-top: 0.85rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border);
+}
+
+.news-extra p {
+  margin: 0;
+  font-size: 0.89rem;
+  color: var(--ink);
+}
+
+/* FAQ PMB */
+.faq-list {
+  display: grid;
+  gap: 0.85rem;
+  max-width: 54rem;
+}
+
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background-color: var(--surface);
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 1.35rem;
+  background: transparent;
+  border: 0;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.faq-question:hover {
+  background-color: var(--surface-muted);
+}
+
+.faq-icon {
+  font-size: 1.25rem;
+  color: var(--maroon);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.faq-answer {
+  padding: 0 1.35rem 1.2rem;
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+}
+
+.faq-answer p {
+  margin: 0;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 960px) {
+  .page-hero-grid,
+  .tuition-layout,
+  .pmb-form-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-row,
+  .tuition-highlights {
+    grid-template-columns: 1fr;
+  }
+}
