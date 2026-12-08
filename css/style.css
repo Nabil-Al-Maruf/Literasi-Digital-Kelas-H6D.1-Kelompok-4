@@ -310,8 +310,20 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   Site Header & Responsive Popover Navbar (Modern Web Guidance)
+   Global Scroll Progress Bar & Site Header (Modern Web Guidance)
    -------------------------------------------------------------------------- */
+.scroll-progress {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 1200;
+  block-size: 3px;
+  background: linear-gradient(90deg, var(--maroon), var(--gold), var(--maroon-light));
+  transform-origin: left center;
+  transform: scaleX(0);
+  pointer-events: none;
+}
+
 .site-header {
   position: sticky;
   inset-block-start: 0;
@@ -320,6 +332,12 @@ ol {
   backdrop-filter: blur(10px);
   border-block-end: 1px solid var(--border);
   box-shadow: 0 2px 12px rgb(26 26 29 / 0.04);
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.site-header.is-scrolled {
+  background-color: rgb(255 255 255 / 0.98);
+  box-shadow: 0 8px 24px rgb(26 26 29 / 0.08);
 }
 
 .site-header.is-measuring * {
@@ -683,10 +701,36 @@ ol {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
   gap: clamp(1.5rem, 3vw, 2.5rem);
   padding-block-end: 2.5rem;
   border-block-end: 1px solid rgb(255 255 255 / 0.12);
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-block-end: 1rem;
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #ffffff;
+}
+
+.footer-logo img {
+  inline-size: 3.25rem;
+  block-size: 3.25rem;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  object-fit: cover;
+}
+
+.footer-brand p {
+  max-inline-size: 34ch;
+  color: #a9adb8;
+  margin: 0;
 }
 
 .footer-col h3 {
@@ -795,6 +839,16 @@ ol {
   padding-block-start: 1.25rem;
   font-size: 0.8rem;
   color: #9ea2ae;
+}
+
+.footer-bottom a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
 }
 
 .footer-legal {
