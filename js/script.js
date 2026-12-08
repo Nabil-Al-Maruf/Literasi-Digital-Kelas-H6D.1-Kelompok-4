@@ -180,7 +180,7 @@
       document.body.classList.remove('is-cursor-visible', 'is-cursor-hover', 'is-cursor-down');
     });
 
-    const interactiveSelector = 'a, button, input, select, textarea, [role="button"], .card, .link-row';
+    const interactiveSelector = 'a, button, input, select, textarea, [role="button"], .card, .fac-card, .why-card, .news-card, .gallery-item, .hero-float, .link-row';
     document.addEventListener('pointerover', (event) => {
       if (event.target instanceof Element && event.target.closest(interactiveSelector)) {
         document.body.classList.add('is-cursor-hover');
@@ -194,12 +194,8 @@
     });
   }
 
-  // 5. Scroll Reveal IntersectionObserver Fallback
-  const supportsScrollTimeline =
-    typeof CSS !== 'undefined' &&
-    CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
-
-  if (!supportsScrollTimeline && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  // 5. Scroll Reveal (One-shot IntersectionObserver: ringan tanpa beban per-frame saat scroll)
+  if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
     const revealEls = document.querySelectorAll('.reveal');
     if (revealEls.length > 0 && 'IntersectionObserver' in window) {
       const revealObserver = new IntersectionObserver(
@@ -211,12 +207,12 @@
             }
           }
         },
-        { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+        { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
       );
 
       revealEls.forEach((el, index) => {
         el.classList.add('reveal-fallback');
-        el.style.transitionDelay = `${(index % 3) * 70}ms`;
+        el.style.transitionDelay = `${(index % 3) * 50}ms`;
         revealObserver.observe(el);
       });
     }
