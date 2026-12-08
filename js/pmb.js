@@ -113,7 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
       pmbFeedback.hidden = false;
     };
 
-    pmbForm.addEventListener('submit', (event) => {
+    pmbForm.addEventListener('submit', async (event) => {
       event.preventDefault();
 
       const nama = pmbForm.nama.value.trim();
@@ -146,6 +146,44 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       const regCode = `ILD-2026-${String(Math.floor(1000 + Math.random() * 9000))}`;
+      const submitBtn = pmbForm.querySelector('button[type="submit"]');
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Mengirim...';
+      }
+
+      try {
+        if (typeof emailjs !== 'undefined') {
+          await emailjs.send(
+            'service_ojv0lri',
+            'template_tepg9br',
+            {
+              email,
+              to_name: nama,
+              kode_ref: regCode,
+              prodi,
+              jalur,
+              portal_link: window.location.href,
+              deadline_date: '31 Maret 2026',
+              contact_number: '(021) 555-0123 / WA +62 811-2233-4455',
+              website_url: window.location.origin
+            },
+            { publicKey: 'hzR84_t8ZWGpR977x' }
+          );
+        }
+      } catch (err) {
+        showFeedbackError('Gagal mengirim email panduan unggah berkas. Silakan coba lagi beberapa saat.');
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Kirim Prapendaftaran PMB';
+        }
+        return;
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Kirim Prapendaftaran PMB';
+      }
 
       pmbFeedback.replaceChildren();
       const title = document.createElement('strong');
