@@ -3,10 +3,10 @@
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // Ganti dengan alamat email tujuan Anda
-  const EMAIL_TUJUAN = 'usmanhabibi59@gmail.com';
+  // Access Key Web3Forms (pesan otomatis masuk ke email terdaftar)
+  const WEB3FORMS_ACCESS_KEY = '545e893f-3f3c-4238-832e-395169d6ee76';
 
-  // 1. Validasi & Pengiriman Formulir Kontak Langsung ke Email (FormSubmit AJAX)
+  // 1. Validasi & Pengiriman Formulir Kontak Langsung ke Email (Web3Forms)
   const form = document.getElementById('contact-form');
   const feedback = document.getElementById('form-feedback');
 
@@ -45,23 +45,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
       try {
         const formData = new FormData();
-        formData.append('_subject', `[Kontak Website ILD] ${topikLabel} - ${nama}`);
+        formData.append('access_key', WEB3FORMS_ACCESS_KEY);
+        formData.append('subject', `[Kontak Website ILD] ${topikLabel} - ${nama}`);
+        formData.append('from_name', 'Portal Institut Literasi Digidaw');
         formData.append('Nama', nama);
         formData.append('Email', email);
         formData.append('Telepon / WhatsApp', telepon);
         formData.append('Topik', topikLabel);
         formData.append('Pesan', pesan);
 
-        const response = await fetch(`https://formsubmit.co/ajax/${EMAIL_TUJUAN}`, {
+        const response = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
-          headers: {
-            Accept: 'application/json'
-          },
           body: formData
         });
 
-        if (!response.ok) {
-          throw new Error('Gagal mengirim pesan.');
+        const result = await response.json();
+        if (!response.ok || !result.success) {
+          throw new Error(result.message || 'Gagal mengirim pesan.');
         }
 
         feedback.textContent = `Terima kasih, ${nama}. Pesan Anda berhasil dikirim ke tim layanan ILD.`;
