@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Beranda — Institut Literasi Digidaw</title>
+  <link rel="icon" type="image/svg+xml" href="assets/beranda/favicon.svg">
   <meta name="description"
     content="Institut Literasi Digidaw (kampus fiktif): program studi, penerimaan mahasiswa baru, kehidupan kampus, dan berita terbaru. Dibuat untuk tugas mata kuliah Literasi Digital.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,11 +14,33 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261208">
-  <link rel="stylesheet" href="css/beranda.css?v=20261208">
+  <link rel="stylesheet" href="css/style.css?v=20261209d">
+  <link rel="stylesheet" href="css/beranda.css?v=20261209d">
 </head>
 
 <body>
+  <!-- Preloader Intro Logo (Ringan & Support Mobile) -->
+  <div id="page-preloader" class="preloader" role="status" aria-live="polite" aria-label="Memuat halaman Institut Literasi Digidaw">
+    <div class="preloader-inner">
+      <video
+        id="preloader-video"
+        class="preloader-video"
+        autoplay
+        muted
+        playsinline
+        preload="auto"
+        poster="assets/beranda/logo-ild.jpg"
+        width="854"
+        height="480"
+      >
+        <source src="assets/beranda/logo-intro.mp4" type="video/mp4">
+      </video>
+      <div class="preloader-bar" aria-hidden="true"><span></span></div>
+      <p class="preloader-label">Memuat aset kampus&hellip;</p>
+      <button id="preloader-skip" class="preloader-skip" type="button">Lewati &rarr;</button>
+    </div>
+  </div>
+
   <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
   <div class="scroll-progress" aria-hidden="true"></div>
 
@@ -61,15 +84,15 @@
     <section class="hero" aria-roledescription="carousel" aria-label="Sorotan kampus">
       <div class="hero-media">
         <figure class="hero-slide is-active" aria-roledescription="slide" aria-label="1 dari 3">
-          <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1920&q=80"
+          <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1280&q=75"
             alt="Gedung kampus bergaya klasik dengan halaman rumput yang luas" fetchpriority="high">
         </figure>
         <figure class="hero-slide" aria-roledescription="slide" aria-label="2 dari 3" aria-hidden="true">
-          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1920&q=80"
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1280&q=75"
             alt="Wisudawan melempar toga ke udara saat matahari terbenam" loading="lazy">
         </figure>
         <figure class="hero-slide" aria-roledescription="slide" aria-label="3 dari 3" aria-hidden="true">
-          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1920&q=80"
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1280&q=75"
             alt="Rak buku melingkar di perpustakaan kampus" loading="lazy">
         </figure>
       </div>
@@ -457,7 +480,7 @@
     <!-- 9. CTA PMB -->
     <section class="cta" aria-label="Ajakan mendaftar">
       <div class="cta-bg" aria-hidden="true">
-        <img src="https://images.unsplash.com/photo-1607013407627-6ee814329547?auto=format&fit=crop&w=1920&q=80" alt=""
+        <img src="https://images.unsplash.com/photo-1607013407627-6ee814329547?auto=format&fit=crop&w=1280&q=75" alt=""
           loading="lazy">
       </div>
       <div class="container cta-inner reveal reveal--zoom">
@@ -528,8 +551,8 @@
     </svg>
   </button>
 
-  <script src="js/script.js?v=20261208"></script>
-  <script src="js/beranda.js?v=20261208"></script>
+  <script src="js/script.js?v=20261209d"></script>
+  <script src="js/beranda.js?v=20261209d"></script>
 </body>
 
 </html>

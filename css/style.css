@@ -329,11 +329,10 @@ ol {
   position: sticky;
   inset-block-start: 0;
   z-index: 1000;
-  background-color: rgb(255 255 255 / 0.96);
-  backdrop-filter: blur(10px);
+  background-color: rgb(255 255 255 / 0.98);
   border-block-end: 1px solid var(--border);
   box-shadow: 0 2px 12px rgb(26 26 29 / 0.04);
-  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+  transition: box-shadow 0.25s ease;
 }
 
 .site-header.is-scrolled {
@@ -935,103 +934,17 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   Custom Cursor Animation (Desktop pointer fine + motion enabled)
-   -------------------------------------------------------------------------- */
-.cursor-dot,
-.cursor-ring {
-  display: none;
-}
-
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .has-custom-cursor .cursor-dot,
-  .has-custom-cursor .cursor-ring {
-    display: block;
-    position: fixed;
-    inset-block-start: 0;
-    inset-inline-start: 0;
-    pointer-events: none;
-    z-index: 9999;
-    border-radius: 50%;
-    opacity: 0;
-    transition: opacity 0.2s ease, width 0.22s ease, height 0.22s ease, background-color 0.22s ease, border-color 0.22s ease;
-    will-change: transform;
-  }
-
-  .has-custom-cursor .cursor-dot {
-    inline-size: 8px;
-    block-size: 8px;
-    margin-inline-start: -4px;
-    margin-block-start: -4px;
-    background-color: var(--maroon);
-    box-shadow: 0 0 0 1px rgb(229 197 122 / 0.85);
-  }
-
-  .has-custom-cursor .cursor-ring {
-    inline-size: 34px;
-    block-size: 34px;
-    margin-inline-start: -17px;
-    margin-block-start: -17px;
-    border: 1.5px solid color-mix(in srgb, var(--maroon) 70%, var(--gold));
-    background-color: rgb(229 197 122 / 0.08);
-  }
-
-  .has-custom-cursor.is-cursor-visible .cursor-dot,
-  .has-custom-cursor.is-cursor-visible .cursor-ring {
-    opacity: 1;
-  }
-
-  .has-custom-cursor.is-cursor-hover .cursor-ring {
-    inline-size: 48px;
-    block-size: 48px;
-    margin-inline-start: -24px;
-    margin-block-start: -24px;
-    border-color: var(--gold-dark);
-    background-color: rgb(128 0 0 / 0.12);
-  }
-
-  .has-custom-cursor.is-cursor-hover .cursor-dot {
-    background-color: var(--gold);
-  }
-
-  .has-custom-cursor.is-cursor-down .cursor-ring {
-    inline-size: 26px;
-    block-size: 26px;
-    margin-inline-start: -13px;
-    margin-block-start: -13px;
-  }
-}
-
-/* --------------------------------------------------------------------------
-   Scroll Reveal Animations (CSS Scroll-Driven + IntersectionObserver Fallback)
+   Scroll Reveal Animations (One-shot IntersectionObserver, ringan saat scroll)
    -------------------------------------------------------------------------- */
 @media (prefers-reduced-motion: no-preference) {
-  @supports ((animation-timeline: view()) and (animation-range: entry)) {
-    @keyframes ild-reveal-up {
-      from {
-        opacity: 0;
-        transform: translateY(2rem);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .reveal {
-      animation: ild-reveal-up linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 28%;
-    }
-  }
-
   .reveal.reveal-fallback {
     opacity: 0;
-    transform: translateY(1.75rem);
-    transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateY(1.25rem);
+    transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .reveal.reveal-fallback.is-visible {
     opacity: 1;
-    transform: translateY(0);
+    transform: none;
   }
 }

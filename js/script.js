@@ -118,88 +118,8 @@
     });
   }
 
-  // 4. Custom Cursor Animation (Hanya untuk perangkat mouse presisi & tidak reduced-motion)
-  const canCustomCursor =
-    matchMedia('(hover: hover) and (pointer: fine)').matches &&
-    matchMedia('(prefers-reduced-motion: no-preference)').matches;
-
-  if (canCustomCursor) {
-    const dot = document.createElement('div');
-    dot.className = 'cursor-dot';
-    dot.setAttribute('aria-hidden', 'true');
-
-    const ring = document.createElement('div');
-    ring.className = 'cursor-ring';
-    ring.setAttribute('aria-hidden', 'true');
-
-    document.body.append(dot, ring);
-    document.body.classList.add('has-custom-cursor');
-
-    let targetX = -100;
-    let targetY = -100;
-    let ringX = -100;
-    let ringY = -100;
-    let rafId = null;
-
-    const animateRing = () => {
-      ringX += (targetX - ringX) * 0.18;
-      ringY += (targetY - ringY) * 0.18;
-      ring.style.transform = `translate3d(${ringX}px, ${ringY}px, 0)`;
-
-      if (Math.abs(targetX - ringX) > 0.2 || Math.abs(targetY - ringY) > 0.2) {
-        rafId = requestAnimationFrame(animateRing);
-      } else {
-        rafId = null;
-      }
-    };
-
-    document.addEventListener(
-      'pointermove',
-      (event) => {
-        if (event.pointerType === 'touch') return;
-        targetX = event.clientX;
-        targetY = event.clientY;
-        dot.style.transform = `translate3d(${targetX}px, ${targetY}px, 0)`;
-        document.body.classList.add('is-cursor-visible');
-        if (!rafId) {
-          rafId = requestAnimationFrame(animateRing);
-        }
-      },
-      { passive: true }
-    );
-
-    document.addEventListener('pointerdown', () => {
-      document.body.classList.add('is-cursor-down');
-    });
-
-    document.addEventListener('pointerup', () => {
-      document.body.classList.remove('is-cursor-down');
-    });
-
-    document.addEventListener('mouseleave', () => {
-      document.body.classList.remove('is-cursor-visible', 'is-cursor-hover', 'is-cursor-down');
-    });
-
-    const interactiveSelector = 'a, button, input, select, textarea, [role="button"], .card, .link-row';
-    document.addEventListener('pointerover', (event) => {
-      if (event.target instanceof Element && event.target.closest(interactiveSelector)) {
-        document.body.classList.add('is-cursor-hover');
-      }
-    });
-
-    document.addEventListener('pointerout', (event) => {
-      if (event.target instanceof Element && event.target.closest(interactiveSelector)) {
-        document.body.classList.remove('is-cursor-hover');
-      }
-    });
-  }
-
-  // 5. Scroll Reveal IntersectionObserver Fallback
-  const supportsScrollTimeline =
-    typeof CSS !== 'undefined' &&
-    CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
-
-  if (!supportsScrollTimeline && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  // 4. Scroll Reveal (One-shot IntersectionObserver: ringan tanpa beban per-frame saat scroll)
+  if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
     const revealEls = document.querySelectorAll('.reveal');
     if (revealEls.length > 0 && 'IntersectionObserver' in window) {
       const revealObserver = new IntersectionObserver(
@@ -211,12 +131,12 @@
             }
           }
         },
-        { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+        { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
       );
 
       revealEls.forEach((el, index) => {
         el.classList.add('reveal-fallback');
-        el.style.transitionDelay = `${(index % 3) * 70}ms`;
+        el.style.transitionDelay = `${(index % 3) * 50}ms`;
         revealObserver.observe(el);
       });
     }

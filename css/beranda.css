@@ -4,6 +4,100 @@
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
+   Preloader Intro Video (Ringan & Support Mobile)
+   -------------------------------------------------------------------------- */
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9500;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background-color: #f5f4f0;
+  transition: opacity 0.45s ease, visibility 0.45s ease;
+}
+
+.preloader.is-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.preloader-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  text-align: center;
+}
+
+.preloader-video {
+  inline-size: min(88dvw, 32rem);
+  block-size: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+  pointer-events: none;
+}
+
+.preloader-bar {
+  inline-size: min(68dvw, 15rem);
+  block-size: 3px;
+  border-radius: 999px;
+  background-color: rgb(128 0 0 / 0.14);
+  overflow: hidden;
+}
+
+.preloader-bar span {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  background: linear-gradient(90deg, var(--maroon), var(--gold-dark));
+  transform-origin: left center;
+  transform: scaleX(0);
+  animation: ild-preload-bar 4.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes ild-preload-bar {
+  to { transform: scaleX(1); }
+}
+
+.preloader-label {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--maroon);
+}
+
+.preloader-skip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 2.5rem;
+  padding: 0.4rem 1.1rem;
+  border: 1px solid rgb(128 0 0 / 0.25);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--maroon);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.preloader-skip:hover {
+  background-color: var(--maroon);
+  color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preloader {
+    display: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
    Utilitas beranda
    -------------------------------------------------------------------------- */
 .eyebrow {
@@ -70,8 +164,7 @@
 .btn-outline-light {
   border-color: rgb(255 255 255 / 0.75);
   color: #ffffff;
-  background-color: rgb(255 255 255 / 0.08);
-  backdrop-filter: blur(6px);
+  background-color: rgb(255 255 255 / 0.12);
 }
 
 .btn-outline-light:hover {
@@ -180,7 +273,6 @@
   block-size: clamp(24rem, 36vw, 30.5rem);
   max-inline-size: 100%;
   object-fit: contain;
-  filter: drop-shadow(0 18px 28px rgb(0 0 0 / 0.45));
   mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
   -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
 }
@@ -194,11 +286,10 @@
   gap: 0.7rem;
   padding: 0.65rem 0.95rem;
   border-radius: var(--radius-md);
-  background-color: rgb(255 255 255 / 0.95);
+  background-color: rgb(255 255 255 / 0.97);
   color: var(--ink);
-  box-shadow: 0 14px 32px rgb(16 4 4 / 0.32);
+  box-shadow: 0 12px 26px rgb(16 4 4 / 0.28);
   border: 1px solid rgb(229 197 122 / 0.65);
-  backdrop-filter: blur(8px);
 }
 
 .hero-float-icon {
@@ -316,8 +407,7 @@
   padding: 0.4rem 0.95rem;
   border-radius: 999px;
   border: 1px solid rgb(229 197 122 / 0.55);
-  background-color: rgb(92 0 0 / 0.55);
-  backdrop-filter: blur(6px);
+  background-color: rgb(92 0 0 / 0.75);
   color: var(--gold);
   font-size: 0.8rem;
   font-weight: 600;
@@ -685,6 +775,7 @@
 
 .finder-search-wrap {
   position: relative;
+  z-index: 60;
   max-inline-size: 40rem;
   margin-block-end: clamp(2rem, 4vw, 2.75rem);
 }
@@ -744,7 +835,7 @@
   position: absolute;
   inset-block-start: calc(100% + 0.5rem);
   inset-inline: 0;
-  z-index: 40;
+  z-index: 65;
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
@@ -806,6 +897,8 @@
 }
 
 .fac-grid {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(1rem, 2vw, 1.5rem);
@@ -1370,10 +1463,6 @@
     animation: ild-float 4s ease-in-out infinite;
   }
 
-  .hero-circle::before {
-    animation: ild-orbit 28s linear infinite;
-  }
-
   .hero-float--top {
     animation: ild-float 4.5s ease-in-out infinite;
   }
@@ -1382,60 +1471,10 @@
     animation: ild-float 5.2s ease-in-out 0.6s infinite;
   }
 
-  /* Variasi animasi scroll (melengkapi .reveal di style.css) */
-  @supports ((animation-timeline: view()) and (animation-range: entry)) {
-    @keyframes ild-reveal-left {
-      from { opacity: 0; transform: translateX(-3rem); }
-      to { opacity: 1; transform: none; }
-    }
-
-    @keyframes ild-reveal-right {
-      from { opacity: 0; transform: translateX(3rem); }
-      to { opacity: 1; transform: none; }
-    }
-
-    @keyframes ild-reveal-zoom {
-      from { opacity: 0; transform: scale(0.9); }
-      to { opacity: 1; transform: none; }
-    }
-
-    .reveal.reveal--left { animation-name: ild-reveal-left; }
-    .reveal.reveal--right { animation-name: ild-reveal-right; }
-    .reveal.reveal--zoom { animation-name: ild-reveal-zoom; }
-
-    /* Efek muncul berurutan (stagger) memakai --i */
-    .reveal[style*="--i"] {
-      animation-range: entry calc(var(--i) * 6%) entry calc(30% + var(--i) * 6%);
-    }
-
-    /* Parallax gambar hero saat scroll */
-    @keyframes ild-hero-parallax {
-      to { transform: translateY(18%); }
-    }
-
-    .hero-media {
-      animation: ild-hero-parallax linear both;
-      animation-timeline: scroll(root);
-      animation-range: 0 100dvh;
-    }
-
-    /* Parallax latar CTA */
-    @keyframes ild-cta-parallax {
-      from { transform: translateY(-12%); }
-      to { transform: translateY(12%); }
-    }
-
-    .cta-bg {
-      inset-block: -15%;
-      animation: ild-cta-parallax linear both;
-      animation-timeline: --cta;
-    }
-  }
-
-  /* Fallback (browser tanpa scroll-driven animation) */
-  .reveal--left.reveal-fallback { transform: translateX(-3rem); }
-  .reveal--right.reveal-fallback { transform: translateX(3rem); }
-  .reveal--zoom.reveal-fallback { transform: scale(0.9); }
+  /* Variasi animasi reveal satu kali (melengkapi .reveal di style.css) */
+  .reveal--left.reveal-fallback { transform: translateX(-1.5rem); }
+  .reveal--right.reveal-fallback { transform: translateX(1.5rem); }
+  .reveal--zoom.reveal-fallback { transform: scale(0.95); }
 
   .reveal--left.reveal-fallback.is-visible,
   .reveal--right.reveal-fallback.is-visible,
