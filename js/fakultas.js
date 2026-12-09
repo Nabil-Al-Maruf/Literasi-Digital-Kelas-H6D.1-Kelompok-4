@@ -4,7 +4,7 @@ const PRODI_LIST = [
   {
     id: 'ti-s1',
     name: 'Teknik Informatika',
-    image: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80',
+    image: 'assets/fakultas/fakultas1.jpg',
     facultyId: 'fik',
     facultyName: 'Fakultas Ilmu Komputer & Literasi Digital',
     level: 'S1',
@@ -22,7 +22,7 @@ const PRODI_LIST = [
   {
     id: 'si-s1',
     name: 'Sistem Informasi',
-    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80',
+    image: 'assets/fakultas/fakultas2.jpg',
     facultyId: 'fik',
     facultyName: 'Fakultas Ilmu Komputer & Literasi Digital',
     level: 'S1',
@@ -40,7 +40,7 @@ const PRODI_LIST = [
   {
     id: 'trpl-d4',
     name: 'Teknologi Rekayasa Perangkat Lunak',
-    image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80',
+    image: 'assets/fakultas/fakultas3.jpg',
     facultyId: 'fik',
     facultyName: 'Fakultas Ilmu Komputer & Literasi Digital',
     level: 'D4',
@@ -58,7 +58,7 @@ const PRODI_LIST = [
   {
     id: 'mti-s2',
     name: 'Magister Teknologi Informasi',
-    image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80',
+    image: 'assets/fakultas/fakultas4.jpg',
     facultyId: 'fik',
     facultyName: 'Fakultas Ilmu Komputer & Literasi Digital',
     level: 'S2',
@@ -76,7 +76,7 @@ const PRODI_LIST = [
   {
     id: 'ik-s1',
     name: 'Ilmu Komunikasi Digital',
-    image: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=800&q=80',
+    image: 'assets/fakultas/fakultas5.jpg',
     facultyId: 'fkm',
     facultyName: 'Fakultas Komunikasi & Media',
     level: 'S1',
@@ -94,7 +94,7 @@ const PRODI_LIST = [
   {
     id: 'pm-d4',
     name: 'Produksi Media Kreatif',
-    image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80',
+    image: 'assets/fakultas/fakultas6.jpg',
     facultyId: 'fkm',
     facultyName: 'Fakultas Komunikasi & Media',
     level: 'D4',
@@ -112,7 +112,7 @@ const PRODI_LIST = [
   {
     id: 'mk-s2',
     name: 'Magister Kajian Media & Literasi',
-    image: 'https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80',
+    image: 'assets/fakultas/fakultas7.jpg',
     facultyId: 'fkm',
     facultyName: 'Fakultas Komunikasi & Media',
     level: 'S2',
@@ -130,7 +130,7 @@ const PRODI_LIST = [
   {
     id: 'bd-s1',
     name: 'Bisnis Digital',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
+    image: 'assets/fakultas/fakultas8.jpg',
     facultyId: 'feb',
     facultyName: 'Fakultas Ekonomi & Bisnis Digital',
     level: 'S1',
@@ -148,7 +148,7 @@ const PRODI_LIST = [
   {
     id: 'ak-s1',
     name: 'Akuntansi & Teknologi Keuangan',
-    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80',
+    image: 'assets/fakultas/fakultas9.jpg',
     facultyId: 'feb',
     facultyName: 'Fakultas Ekonomi & Bisnis Digital',
     level: 'S1',
@@ -166,7 +166,7 @@ const PRODI_LIST = [
   {
     id: 'dkv-s1',
     name: 'Desain Komunikasi Visual',
-    image: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80',
+    image: 'assets/fakultas/fakultas10.jpg',
     facultyId: 'fds',
     facultyName: 'Desain & Seni Kreatif',
     level: 'S1',
@@ -184,7 +184,7 @@ const PRODI_LIST = [
   {
     id: 'di-d4',
     name: 'Desain Interaksi & UI/UX',
-    image: 'https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=800&q=80',
+    image: 'assets/fakultas/fakultas11.jpg',
     facultyId: 'fds',
     facultyName: 'Desain & Seni Kreatif',
     level: 'D4',
@@ -202,7 +202,7 @@ const PRODI_LIST = [
   {
     id: 'an-s1',
     name: 'Animasi & Game Art',
-    image: 'https://images.unsplash.com/photo-1616588589676-62b3bd4ff6d2?auto=format&fit=crop&w=800&q=80',
+    image: 'assets/fakultas/fakultas12.jpg',
     facultyId: 'fds',
     facultyName: 'Desain & Seni Kreatif',
     level: 'S1',
