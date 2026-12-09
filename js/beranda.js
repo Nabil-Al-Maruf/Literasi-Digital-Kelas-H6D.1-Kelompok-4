@@ -70,11 +70,10 @@
     const slides = [...hero.querySelectorAll('.hero-slide')];
     const dots = [...hero.querySelectorAll('.hero-dot')];
     const pauseBtn = hero.querySelector('.hero-pause');
-    const DURATION = 6000;
+    const DURATION = 5000;
     let current = 0;
     let timer = null;
     let userPaused = reduceMotion; // reduce motion = tidak autoplay
-    let hoverPaused = false;
 
     hero.style.setProperty('--slide-duration', `${DURATION}ms`);
 
@@ -92,7 +91,6 @@
         const active = i === current;
         slide.classList.toggle('is-active', active);
         slide.setAttribute('aria-hidden', String(!active));
-        if (active) slide.querySelector('img')?.removeAttribute('loading');
       });
       dots.forEach((dot, i) => {
         const active = i === current;
@@ -110,13 +108,13 @@
 
     const start = () => {
       stop();
-      if (userPaused || hoverPaused) return;
+      if (userPaused) return;
       restartBar();
       timer = setInterval(() => goTo(current + 1), DURATION);
     };
 
     const syncState = () => {
-      const paused = userPaused || hoverPaused;
+      const paused = userPaused;
       hero.classList.toggle('is-autoplay', !userPaused);
       hero.classList.toggle('is-paused', paused);
       if (pauseBtn) {
@@ -138,32 +136,6 @@
       if (userPaused) stop();
       else {
         goTo(current);
-        start();
-      }
-    });
-
-    hero.addEventListener('mouseenter', () => {
-      hoverPaused = true;
-      syncState();
-      stop();
-    });
-
-    hero.addEventListener('mouseleave', () => {
-      hoverPaused = false;
-      syncState();
-      start();
-    });
-
-    hero.addEventListener('focusin', () => {
-      hoverPaused = true;
-      syncState();
-      stop();
-    });
-
-    hero.addEventListener('focusout', (event) => {
-      if (!hero.contains(event.relatedTarget)) {
-        hoverPaused = false;
-        syncState();
         start();
       }
     });

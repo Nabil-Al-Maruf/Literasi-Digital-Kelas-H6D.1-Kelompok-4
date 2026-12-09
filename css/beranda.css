@@ -1369,16 +1369,6 @@
    Semua animasi dimatikan otomatis untuk pengguna "reduce motion".
    ========================================================================== */
 @media (prefers-reduced-motion: no-preference) {
-  /* Hero: efek Ken Burns pada slide aktif */
-  @keyframes ild-kenburns {
-    from { scale: 1.15; }
-    to { scale: 1; }
-  }
-
-  .hero-slide.is-active img {
-    animation: ild-kenburns 7s ease-out both;
-  }
-
   /* Hero: teks muncul bertahap saat halaman dibuka */
   @keyframes ild-fade-up {
     from {

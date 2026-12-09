@@ -19,11 +19,31 @@
    Page Hero
    -------------------------------------------------------------------------- */
 .fakultas-hero {
-  background:
-    linear-gradient(135deg, rgb(92 0 0 / 0.88) 0%, rgb(128 0 0 / 0.82) 65%, rgb(163 22 22 / 0.78) 100%),
-    url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1600&q=80') center / cover no-repeat;
   color: var(--surface);
   padding-block: clamp(3rem, 6vw, 4.75rem);
+  position: relative;
+}
+
+.fakultas-hero-media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.fakultas-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fakultas-hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgb(92 0 0 / 0.88) 0%, rgb(128 0 0 / 0.82) 65%, rgb(163 22 22 / 0.78) 100%);
+}
+
+.fakultas-hero > .container {
   position: relative;
 }
 
